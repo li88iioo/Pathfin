@@ -10,6 +10,9 @@ import androidx.test.platform.app.InstrumentationRegistry
 import androidx.compose.ui.unit.IntSize
 import coil3.ImageLoader
 import coil3.decode.DataSource
+import coil3.network.okhttp.OkHttpNetworkFetcherFactory
+import coil3.request.CachePolicy
+import coil3.request.ErrorResult
 import coil3.request.ImageRequest
 import coil3.request.SuccessResult
 import coil3.request.allowHardware
@@ -25,6 +28,7 @@ import java.io.ByteArrayOutputStream
 import java.util.UUID
 import java.util.concurrent.CountDownLatch
 import java.util.concurrent.TimeUnit
+import java.util.concurrent.atomic.AtomicBoolean
 import java.util.concurrent.atomic.AtomicInteger
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -36,6 +40,7 @@ import kotlinx.coroutines.withTimeout
 import okhttp3.MediaType.Companion.toMediaType
 import okhttp3.OkHttpClient
 import okhttp3.Protocol
+import okhttp3.Request
 import okhttp3.Response
 import okhttp3.ResponseBody.Companion.toResponseBody
 import org.junit.After
@@ -45,7 +50,7 @@ import org.junit.Test
 import org.junit.runner.RunWith
 import kotlin.math.roundToInt
 
-/** 真实 Coil 解码/内存命中；OkHttp 合成传输只返回自制 PNG，不访问服务器和账号存储。 */
+/** 真实 Coil 解码与缓存；OkHttp 使用合成响应，不访问服务器和账号存储。 */
 @RunWith(AndroidJUnit4::class)
 class PosterWarmCacheTest {
     private lateinit var context: Context
@@ -261,6 +266,80 @@ class PosterWarmCacheTest {
         } finally { PosterImageCache.release(loader) }
     }
 
+    @Test fun legacyFailedThumbnailsRecoverWithoutRemovingHealthySizes() = runBlocking {
+        val seeding = AtomicBoolean(true)
+        val client = transport(responseOverride = { request ->
+            when {
+                !seeding.get() -> null
+                request.url.queryParameter("maxWidth") == "320" -> failedImageResponse(request, 404)
+                request.url.queryParameter("maxWidth") == "420" -> failedImageResponse(request, 200)
+                else -> null
+            }
+        })
+        val session = account("legacy-failed-thumbnails")
+        val loader = PosterImageCache.prepareLoader(context, session, client)
+        val disk = requireNotNull(loader.diskCache)
+        val legacy = ImageLoader.Builder(context)
+            .components { add(OkHttpNetworkFetcherFactory(callFactory = { client })) }
+            .diskCache { disk }
+            .build()
+        val healthy = posterRequest(client, session, 240)
+        val failures = listOf(posterRequest(client, session, 320), posterRequest(client, session, 420))
+        try {
+            assertTrue(legacy.execute(healthy) is SuccessResult)
+            for (request in failures) {
+                assertTrue(legacy.execute(request) is ErrorResult)
+                assertTrue("旧版确实缓存了这个失败响应",
+                    disk.openSnapshot(requireNotNull(request.diskCacheKey))?.use { true } == true)
+            }
+            assertEquals(3, calls.get())
+            seeding.set(false)
+
+            for (request in failures) {
+                assertEquals(DataSource.NETWORK, (loader.execute(request) as SuccessResult).dataSource)
+            }
+            assertEquals("每个坏缩略图只重新请求一次", 5, calls.get())
+
+            loader.memoryCache!!.clear()
+            for (request in listOf(healthy) + failures) {
+                val offline = request.newBuilder().networkCachePolicy(CachePolicy.DISABLED).build()
+                assertEquals(DataSource.DISK, (loader.execute(offline) as SuccessResult).dataSource)
+            }
+            assertEquals("健康和恢复后的缩略图都可离线读取", 5, calls.get())
+        } finally {
+            legacy.shutdown()
+            PosterImageCache.release(loader)
+        }
+    }
+
+    @Test fun freshFailuresDoNotPoisonLaterRequests() = runBlocking {
+        val fail = AtomicBoolean(true)
+        val client = transport(responseOverride = { request ->
+            if (fail.get()) failedImageResponse(request, if (request.url.queryParameter("maxWidth") == "320") 404 else 200)
+            else null
+        })
+        val session = account("new-failed-thumbnails")
+        val loader = PosterImageCache.prepareLoader(context, session, client)
+        val missing = posterRequest(client, session, 320)
+        val malformed = posterRequest(client, session, 420)
+        val disk = requireNotNull(loader.diskCache)
+        try {
+            assertTrue(loader.execute(missing) is ErrorResult)
+            assertEquals("首次 404 不重复请求", 1, calls.get())
+            assertTrue(loader.execute(malformed) is ErrorResult)
+            assertEquals("网络新返回的坏图片不重复请求", 2, calls.get())
+            val requests = listOf(missing, malformed)
+            for (request in requests) {
+                assertNull(disk.openSnapshot(requireNotNull(request.diskCacheKey))?.use { true })
+            }
+            fail.set(false)
+            for (request in requests) {
+                assertEquals(DataSource.NETWORK, (loader.execute(request) as SuccessResult).dataSource)
+            }
+            assertEquals(4, calls.get())
+        } finally { PosterImageCache.release(loader) }
+    }
+
     @Test fun eightSameHostPostersStartTogetherWithoutChangingTheParentClientLimit() = runBlocking {
         val started = CountDownLatch(8)
         val release = CountDownLatch(1)
@@ -306,7 +385,24 @@ class PosterWarmCacheTest {
         result as SuccessResult
     }
 
-    private fun transport(width: Int = 48, height: Int = 72, beforeResponse: () -> Unit = {}): OkHttpClient {
+    private fun posterRequest(client: OkHttpClient, session: Session, width: Int): ImageRequest {
+        val api = JellyfinApi(client)
+        val item = MediaItem("fixture", "封面缓存样片", "Movie", imageTag = "one")
+        val url = requireNotNull(PosterRequests.url(api, session, item, width, "Primary"))
+        return PosterRequests.build(context, session, api, url, IntSize(width, width * 3 / 2))
+    }
+
+    private fun failedImageResponse(request: Request, code: Int): Response =
+        Response.Builder().request(request).protocol(Protocol.HTTP_1_1).code(code).message("Synthetic failure")
+            .header("Cache-Control", "no-store").header("Content-Type", "image/png")
+            .body("not a PNG".toResponseBody("image/png".toMediaType())).build()
+
+    private fun transport(
+        width: Int = 48,
+        height: Int = 72,
+        responseOverride: (Request) -> Response? = { null },
+        beforeResponse: () -> Unit = {},
+    ): OkHttpClient {
         val bitmap = Bitmap.createBitmap(width, height, Bitmap.Config.ARGB_8888)
         bitmap.eraseColor(Color.rgb(35, 145, 220))
         val bytes = ByteArrayOutputStream().use { output ->
@@ -318,9 +414,9 @@ class PosterWarmCacheTest {
             check(chain.request().url.host == "poster-warm.invalid")
             calls.incrementAndGet()
             beforeResponse()
-            Response.Builder().request(chain.request()).protocol(Protocol.HTTP_1_1).code(200).message("Synthetic PNG")
-                .header("Content-Type", "image/png").header("Cache-Control", "public, max-age=3600")
-                .body(bytes.toResponseBody("image/png".toMediaType())).build()
+            responseOverride(chain.request()) ?: Response.Builder().request(chain.request()).protocol(Protocol.HTTP_1_1)
+                .code(200).message("Synthetic PNG").header("Content-Type", "image/png")
+                .header("Cache-Control", "public, max-age=3600").body(bytes.toResponseBody("image/png".toMediaType())).build()
         }.build().also { clients += it }
     }
 

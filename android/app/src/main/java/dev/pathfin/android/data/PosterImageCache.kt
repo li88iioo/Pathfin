@@ -3,6 +3,7 @@ package dev.pathfin.android.data
 import android.content.Context
 import android.util.AtomicFile
 import coil3.ImageLoader
+import coil3.annotation.ExperimentalCoilApi
 import coil3.disk.DiskCache
 import coil3.memory.MemoryCache
 import coil3.network.okhttp.OkHttpNetworkFetcherFactory
@@ -222,9 +223,13 @@ internal object PosterImageCache {
         }
     }
 
+    @OptIn(ExperimentalCoilApi::class)
     private fun buildLoader(context: Context, client: OkHttpClient, diskCache: DiskCache?): ImageLoader =
         ImageLoader.Builder(context.applicationContext)
-            .components { add(OkHttpNetworkFetcherFactory(callFactory = { client })) }
+            .components {
+                if (diskCache != null) add(RecoveringPosterCache(diskCache))
+                add(OkHttpNetworkFetcherFactory(callFactory = { client }, cacheStrategy = { PosterCacheStrategy }))
+            }
             .memoryCache {
                 MemoryCache.Builder().maxSizeBytes(MEMORY_BYTES_PER_LOADER).weakReferencesEnabled(false).build()
             }
