@@ -8,11 +8,11 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>androidx.compose.animation</groupId>
   <artifactId>animation-android</artifactId>
-  <version>1.13.0</version>
+  <version>1.13.1</version>
   <packaging>aar</packaging>
   <name>Compose Animation</name>
   <description>Compose animation library</description>
-  <url>https://developer.android.com/jetpack/androidx/releases/compose-animation#1.13.0</url>
+  <url>https://developer.android.com/jetpack/androidx/releases/compose-animation#1.13.1</url>
   <inceptionYear>2019</inceptionYear>
   <organization>
     <name>The Android Open Source Project</name>
@@ -38,27 +38,27 @@
       <dependency>
         <groupId>androidx.compose.animation</groupId>
         <artifactId>animation-lint</artifactId>
-        <version>1.13.0</version>
+        <version>1.13.1</version>
       </dependency>
       <dependency>
         <groupId>androidx.compose.animation</groupId>
         <artifactId>animation-core</artifactId>
-        <version>1.13.0</version>
+        <version>1.13.1</version>
       </dependency>
       <dependency>
         <groupId>androidx.compose.animation</groupId>
         <artifactId>animation-core-lint</artifactId>
-        <version>1.13.0</version>
+        <version>1.13.1</version>
       </dependency>
       <dependency>
         <groupId>androidx.compose.animation</groupId>
         <artifactId>animation-tooling-internal</artifactId>
-        <version>1.13.0</version>
+        <version>1.13.1</version>
       </dependency>
       <dependency>
         <groupId>androidx.compose.animation</groupId>
         <artifactId>animation-graphics</artifactId>
-        <version>1.13.0</version>
+        <version>1.13.1</version>
       </dependency>
     </dependencies>
   </dependencyManagement>
@@ -86,21 +86,21 @@
     <dependency>
       <groupId>androidx.compose.runtime</groupId>
       <artifactId>runtime-android</artifactId>
-      <version>1.13.0</version>
+      <version>1.13.1</version>
       <scope>compile</scope>
       <type>aar</type>
     </dependency>
     <dependency>
       <groupId>androidx.compose.ui</groupId>
       <artifactId>ui-geometry-android</artifactId>
-      <version>1.13.0</version>
+      <version>1.13.1</version>
       <scope>compile</scope>
       <type>aar</type>
     </dependency>
     <dependency>
       <groupId>androidx.compose.ui</groupId>
       <artifactId>ui-android</artifactId>
-      <version>1.13.0</version>
+      <version>1.13.1</version>
       <scope>runtime</scope>
       <type>aar</type>
     </dependency>
@@ -119,21 +119,21 @@
     <dependency>
       <groupId>androidx.compose.ui</groupId>
       <artifactId>ui-graphics-android</artifactId>
-      <version>1.13.0</version>
+      <version>1.13.1</version>
       <scope>runtime</scope>
       <type>aar</type>
     </dependency>
     <dependency>
       <groupId>androidx.compose.ui</groupId>
       <artifactId>ui-util-android</artifactId>
-      <version>1.13.0</version>
+      <version>1.13.1</version>
       <scope>runtime</scope>
       <type>aar</type>
     </dependency>
     <dependency>
       <groupId>androidx.compose.animation</groupId>
       <artifactId>animation-core-android</artifactId>
-      <version>[1.13.0]</version>
+      <version>[1.13.1]</version>
       <scope>compile</scope>
       <type>aar</type>
     </dependency>

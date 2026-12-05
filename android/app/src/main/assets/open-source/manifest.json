@@ -565,18 +565,18 @@
       "artifacts": [
         {
           "fileName": "animation.aar",
-          "id": "androidx.compose.animation:animation-android:1.13.0",
-          "sha256": "2ee220773b320285f19ae6234c01912e46aaf10eda55a7099875e4f9f22ce873",
+          "id": "androidx.compose.animation:animation-android:1.13.1",
+          "sha256": "c2e72e00cc93b0896806988712bcbc5b76cafcb7ad1c8649b67453d92efc8300",
           "type": "aar"
         }
       ],
       "group": "androidx.compose.animation",
-      "id": "androidx.compose.animation:animation-android:1.13.0",
+      "id": "androidx.compose.animation:animation-android:1.13.1",
       "kind": "maven",
       "licenseDeclarations": [
         {
-          "declaredBy": "androidx.compose.animation:animation-android:1.13.0",
-          "evidence": "evidence/poms/androidx.compose.animation__animation-android__1.13.0.pom",
+          "declaredBy": "androidx.compose.animation:animation-android:1.13.1",
+          "evidence": "evidence/poms/androidx.compose.animation__animation-android__1.13.1.pom",
           "id": "Apache-2.0",
           "name": "The Apache Software License, Version 2.0",
           "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
@@ -588,11 +588,11 @@
       "links": [
         {
           "label": "项目主页",
-          "url": "https://developer.android.com/jetpack/androidx/releases/compose-animation#1.13.0"
+          "url": "https://developer.android.com/jetpack/androidx/releases/compose-animation#1.13.1"
         },
         {
           "label": "精确版本 POM",
-          "url": "https://dl.google.com/dl/android/maven2/androidx/compose/animation/animation-android/1.13.0/animation-android-1.13.0.pom"
+          "url": "https://dl.google.com/dl/android/maven2/androidx/compose/animation/animation-android/1.13.1/animation-android-1.13.1.pom"
         }
       ],
       "name": "Compose Animation",
@@ -608,29 +608,29 @@
           "kind": "license",
           "path": "texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
           "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
-          "source": "androidx.compose.animation:animation-android:1.13.0/animation.aar!/META-INF/androidx/compose/animation/animation/LICENSE.txt",
+          "source": "androidx.compose.animation:animation-android:1.13.1/animation.aar!/META-INF/androidx/compose/animation/animation/LICENSE.txt",
           "title": "LICENSE.txt"
         }
       ],
-      "version": "1.13.0"
+      "version": "1.13.1"
     },
     {
       "artifact": "animation-core-android",
       "artifacts": [
         {
           "fileName": "animation-core.aar",
-          "id": "androidx.compose.animation:animation-core-android:1.13.0",
-          "sha256": "2b8fc2beedd30bff72faeb44515110ad5c0b651304dcf5b25fc61f251d589b79",
+          "id": "androidx.compose.animation:animation-core-android:1.13.1",
+          "sha256": "dae3960050695b3f73a9eb685eeacfdcafecf460a85a9c2a8582685411c6eeea",
           "type": "aar"
         }
       ],
       "group": "androidx.compose.animation",
-      "id": "androidx.compose.animation:animation-core-android:1.13.0",
+      "id": "androidx.compose.animation:animation-core-android:1.13.1",
       "kind": "maven",
       "licenseDeclarations": [
         {
-          "declaredBy": "androidx.compose.animation:animation-core-android:1.13.0",
-          "evidence": "evidence/poms/androidx.compose.animation__animation-core-android__1.13.0.pom",
+          "declaredBy": "androidx.compose.animation:animation-core-android:1.13.1",
+          "evidence": "evidence/poms/androidx.compose.animation__animation-core-android__1.13.1.pom",
           "id": "Apache-2.0",
           "name": "The Apache Software License, Version 2.0",
           "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
@@ -642,11 +642,11 @@
       "links": [
         {
           "label": "项目主页",
-          "url": "https://developer.android.com/jetpack/androidx/releases/compose-animation#1.13.0"
+          "url": "https://developer.android.com/jetpack/androidx/releases/compose-animation#1.13.1"
         },
         {
           "label": "精确版本 POM",
-          "url": "https://dl.google.com/dl/android/maven2/androidx/compose/animation/animation-core-android/1.13.0/animation-core-android-1.13.0.pom"
+          "url": "https://dl.google.com/dl/android/maven2/androidx/compose/animation/animation-core-android/1.13.1/animation-core-android-1.13.1.pom"
         }
       ],
       "name": "Compose Animation Core",
@@ -662,29 +662,29 @@
           "kind": "license",
           "path": "texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
           "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
-          "source": "androidx.compose.animation:animation-core-android:1.13.0/animation-core.aar!/META-INF/androidx/compose/animation/animation-core/LICENSE.txt",
+          "source": "androidx.compose.animation:animation-core-android:1.13.1/animation-core.aar!/META-INF/androidx/compose/animation/animation-core/LICENSE.txt",
           "title": "LICENSE.txt"
         }
       ],
-      "version": "1.13.0"
+      "version": "1.13.1"
     },
     {
       "artifact": "foundation-android",
       "artifacts": [
         {
           "fileName": "foundation.aar",
-          "id": "androidx.compose.foundation:foundation-android:1.13.0",
-          "sha256": "9c97dbb937321607311a081ac095551f160293b78624df51129e17b25b627f2c",
+          "id": "androidx.compose.foundation:foundation-android:1.13.1",
+          "sha256": "e591e63ca950ae6d8caa0134e12bf5be76915d3e50fe1adb58aeb001849e49ee",
           "type": "aar"
         }
       ],
       "group": "androidx.compose.foundation",
-      "id": "androidx.compose.foundation:foundation-android:1.13.0",
+      "id": "androidx.compose.foundation:foundation-android:1.13.1",
       "kind": "maven",
       "licenseDeclarations": [
         {
-          "declaredBy": "androidx.compose.foundation:foundation-android:1.13.0",
-          "evidence": "evidence/poms/androidx.compose.foundation__foundation-android__1.13.0.pom",
+          "declaredBy": "androidx.compose.foundation:foundation-android:1.13.1",
+          "evidence": "evidence/poms/androidx.compose.foundation__foundation-android__1.13.1.pom",
           "id": "Apache-2.0",
           "name": "The Apache Software License, Version 2.0",
           "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
@@ -696,11 +696,11 @@
       "links": [
         {
           "label": "项目主页",
-          "url": "https://developer.android.com/jetpack/androidx/releases/compose-foundation#1.13.0"
+          "url": "https://developer.android.com/jetpack/androidx/releases/compose-foundation#1.13.1"
         },
         {
           "label": "精确版本 POM",
-          "url": "https://dl.google.com/dl/android/maven2/androidx/compose/foundation/foundation-android/1.13.0/foundation-android-1.13.0.pom"
+          "url": "https://dl.google.com/dl/android/maven2/androidx/compose/foundation/foundation-android/1.13.1/foundation-android-1.13.1.pom"
         }
       ],
       "name": "Compose Foundation",
@@ -716,29 +716,29 @@
           "kind": "license",
           "path": "texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
           "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
-          "source": "androidx.compose.foundation:foundation-android:1.13.0/foundation.aar!/META-INF/androidx/compose/foundation/foundation/LICENSE.txt",
+          "source": "androidx.compose.foundation:foundation-android:1.13.1/foundation.aar!/META-INF/androidx/compose/foundation/foundation/LICENSE.txt",
           "title": "LICENSE.txt"
         }
       ],
-      "version": "1.13.0"
+      "version": "1.13.1"
     },
     {
       "artifact": "foundation-layout-android",
       "artifacts": [
         {
           "fileName": "foundation-layout.aar",
-          "id": "androidx.compose.foundation:foundation-layout-android:1.13.0",
-          "sha256": "32d2dd25683e8b18fd88370241072acab1cf275646e37cfb6b7677f52e107975",
+          "id": "androidx.compose.foundation:foundation-layout-android:1.13.1",
+          "sha256": "db923ea4ed384175d801a23c796fc31fd9f72821fa3160fe0a308fea3d56dc6f",
           "type": "aar"
         }
       ],
       "group": "androidx.compose.foundation",
-      "id": "androidx.compose.foundation:foundation-layout-android:1.13.0",
+      "id": "androidx.compose.foundation:foundation-layout-android:1.13.1",
       "kind": "maven",
       "licenseDeclarations": [
         {
-          "declaredBy": "androidx.compose.foundation:foundation-layout-android:1.13.0",
-          "evidence": "evidence/poms/androidx.compose.foundation__foundation-layout-android__1.13.0.pom",
+          "declaredBy": "androidx.compose.foundation:foundation-layout-android:1.13.1",
+          "evidence": "evidence/poms/androidx.compose.foundation__foundation-layout-android__1.13.1.pom",
           "id": "Apache-2.0",
           "name": "The Apache Software License, Version 2.0",
           "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
@@ -750,11 +750,11 @@
       "links": [
         {
           "label": "项目主页",
-          "url": "https://developer.android.com/jetpack/androidx/releases/compose-foundation#1.13.0"
+          "url": "https://developer.android.com/jetpack/androidx/releases/compose-foundation#1.13.1"
         },
         {
           "label": "精确版本 POM",
-          "url": "https://dl.google.com/dl/android/maven2/androidx/compose/foundation/foundation-layout-android/1.13.0/foundation-layout-android-1.13.0.pom"
+          "url": "https://dl.google.com/dl/android/maven2/androidx/compose/foundation/foundation-layout-android/1.13.1/foundation-layout-android-1.13.1.pom"
         }
       ],
       "name": "Compose Layouts",
@@ -770,11 +770,11 @@
           "kind": "license",
           "path": "texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
           "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
-          "source": "androidx.compose.foundation:foundation-layout-android:1.13.0/foundation-layout.aar!/META-INF/androidx/compose/foundation/foundation-layout/LICENSE.txt",
+          "source": "androidx.compose.foundation:foundation-layout-android:1.13.1/foundation-layout.aar!/META-INF/androidx/compose/foundation/foundation-layout/LICENSE.txt",
           "title": "LICENSE.txt"
         }
       ],
-      "version": "1.13.0"
+      "version": "1.13.1"
     },
     {
       "artifact": "material3-android",
@@ -983,18 +983,18 @@
       "artifacts": [
         {
           "fileName": "material-ripple.aar",
-          "id": "androidx.compose.material:material-ripple-android:1.13.0",
-          "sha256": "c031c2416a283f8a7f58a969149c4247250237a194218fee4a9ff56cbd250cc2",
+          "id": "androidx.compose.material:material-ripple-android:1.13.1",
+          "sha256": "06c56428fbcd7f8bfd1ca2e4667fba374e790143165f66829e0987781fb83c7f",
           "type": "aar"
         }
       ],
       "group": "androidx.compose.material",
-      "id": "androidx.compose.material:material-ripple-android:1.13.0",
+      "id": "androidx.compose.material:material-ripple-android:1.13.1",
       "kind": "maven",
       "licenseDeclarations": [
         {
-          "declaredBy": "androidx.compose.material:material-ripple-android:1.13.0",
-          "evidence": "evidence/poms/androidx.compose.material__material-ripple-android__1.13.0.pom",
+          "declaredBy": "androidx.compose.material:material-ripple-android:1.13.1",
+          "evidence": "evidence/poms/androidx.compose.material__material-ripple-android__1.13.1.pom",
           "id": "Apache-2.0",
           "name": "The Apache Software License, Version 2.0",
           "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
@@ -1006,11 +1006,11 @@
       "links": [
         {
           "label": "项目主页",
-          "url": "https://developer.android.com/jetpack/androidx/releases/compose-material#1.13.0"
+          "url": "https://developer.android.com/jetpack/androidx/releases/compose-material#1.13.1"
         },
         {
           "label": "精确版本 POM",
-          "url": "https://dl.google.com/dl/android/maven2/androidx/compose/material/material-ripple-android/1.13.0/material-ripple-android-1.13.0.pom"
+          "url": "https://dl.google.com/dl/android/maven2/androidx/compose/material/material-ripple-android/1.13.1/material-ripple-android-1.13.1.pom"
         }
       ],
       "name": "Compose Material Ripple",
@@ -1026,29 +1026,29 @@
           "kind": "license",
           "path": "texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
           "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
-          "source": "androidx.compose.material:material-ripple-android:1.13.0/material-ripple.aar!/META-INF/androidx/compose/material/material-ripple/LICENSE.txt",
+          "source": "androidx.compose.material:material-ripple-android:1.13.1/material-ripple.aar!/META-INF/androidx/compose/material/material-ripple/LICENSE.txt",
           "title": "LICENSE.txt"
         }
       ],
-      "version": "1.13.0"
+      "version": "1.13.1"
     },
     {
       "artifact": "runtime-android",
       "artifacts": [
         {
           "fileName": "runtime.aar",
-          "id": "androidx.compose.runtime:runtime-android:1.13.0",
-          "sha256": "39caa686185abd9b3366c04eb4691eb38828af9469d5df1cd6455b89d3b43bd3",
+          "id": "androidx.compose.runtime:runtime-android:1.13.1",
+          "sha256": "245e70e0f13d63b590cbe165704cc8158d241ee726525844bc2277bffa9b4c99",
           "type": "aar"
         }
       ],
       "group": "androidx.compose.runtime",
-      "id": "androidx.compose.runtime:runtime-android:1.13.0",
+      "id": "androidx.compose.runtime:runtime-android:1.13.1",
       "kind": "maven",
       "licenseDeclarations": [
         {
-          "declaredBy": "androidx.compose.runtime:runtime-android:1.13.0",
-          "evidence": "evidence/poms/androidx.compose.runtime__runtime-android__1.13.0.pom",
+          "declaredBy": "androidx.compose.runtime:runtime-android:1.13.1",
+          "evidence": "evidence/poms/androidx.compose.runtime__runtime-android__1.13.1.pom",
           "id": "Apache-2.0",
           "name": "The Apache Software License, Version 2.0",
           "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
@@ -1060,11 +1060,11 @@
       "links": [
         {
           "label": "项目主页",
-          "url": "https://developer.android.com/jetpack/androidx/releases/compose-runtime#1.13.0"
+          "url": "https://developer.android.com/jetpack/androidx/releases/compose-runtime#1.13.1"
         },
         {
           "label": "精确版本 POM",
-          "url": "https://dl.google.com/dl/android/maven2/androidx/compose/runtime/runtime-android/1.13.0/runtime-android-1.13.0.pom"
+          "url": "https://dl.google.com/dl/android/maven2/androidx/compose/runtime/runtime-android/1.13.1/runtime-android-1.13.1.pom"
         }
       ],
       "name": "Compose Runtime",
@@ -1080,29 +1080,29 @@
           "kind": "license",
           "path": "texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
           "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
-          "source": "androidx.compose.runtime:runtime-android:1.13.0/runtime.aar!/META-INF/androidx/compose/runtime/runtime/LICENSE.txt",
+          "source": "androidx.compose.runtime:runtime-android:1.13.1/runtime.aar!/META-INF/androidx/compose/runtime/runtime/LICENSE.txt",
           "title": "LICENSE.txt"
         }
       ],
-      "version": "1.13.0"
+      "version": "1.13.1"
     },
     {
       "artifact": "runtime-annotation-android",
       "artifacts": [
         {
           "fileName": "runtime-annotation.aar",
-          "id": "androidx.compose.runtime:runtime-annotation-android:1.13.0",
-          "sha256": "e2a54a464a34924dd824d54c4208cc69b3765adc981ad773bdc11297b1ce0781",
+          "id": "androidx.compose.runtime:runtime-annotation-android:1.13.1",
+          "sha256": "3084d96cdbf2f1f6d7783bc12c38928cca55328ef4045e9bee6f9ea5409f94a0",
           "type": "aar"
         }
       ],
       "group": "androidx.compose.runtime",
-      "id": "androidx.compose.runtime:runtime-annotation-android:1.13.0",
+      "id": "androidx.compose.runtime:runtime-annotation-android:1.13.1",
       "kind": "maven",
       "licenseDeclarations": [
         {
-          "declaredBy": "androidx.compose.runtime:runtime-annotation-android:1.13.0",
-          "evidence": "evidence/poms/androidx.compose.runtime__runtime-annotation-android__1.13.0.pom",
+          "declaredBy": "androidx.compose.runtime:runtime-annotation-android:1.13.1",
+          "evidence": "evidence/poms/androidx.compose.runtime__runtime-annotation-android__1.13.1.pom",
           "id": "Apache-2.0",
           "name": "The Apache Software License, Version 2.0",
           "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
@@ -1114,11 +1114,11 @@
       "links": [
         {
           "label": "项目主页",
-          "url": "https://developer.android.com/jetpack/androidx/releases/compose-runtime#1.13.0"
+          "url": "https://developer.android.com/jetpack/androidx/releases/compose-runtime#1.13.1"
         },
         {
           "label": "精确版本 POM",
-          "url": "https://dl.google.com/dl/android/maven2/androidx/compose/runtime/runtime-annotation-android/1.13.0/runtime-annotation-android-1.13.0.pom"
+          "url": "https://dl.google.com/dl/android/maven2/androidx/compose/runtime/runtime-annotation-android/1.13.1/runtime-annotation-android-1.13.1.pom"
         }
       ],
       "name": "Compose Runtime Annotation",
@@ -1134,29 +1134,29 @@
           "kind": "license",
           "path": "texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
           "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
-          "source": "androidx.compose.runtime:runtime-annotation-android:1.13.0/runtime-annotation.aar!/META-INF/androidx/compose/runtime/runtime-annotation/LICENSE.txt",
+          "source": "androidx.compose.runtime:runtime-annotation-android:1.13.1/runtime-annotation.aar!/META-INF/androidx/compose/runtime/runtime-annotation/LICENSE.txt",
           "title": "LICENSE.txt"
         }
       ],
-      "version": "1.13.0"
+      "version": "1.13.1"
     },
     {
       "artifact": "runtime-retain-android",
       "artifacts": [
         {
           "fileName": "runtime-retain.aar",
-          "id": "androidx.compose.runtime:runtime-retain-android:1.13.0",
-          "sha256": "cdd5001eaf098540aa7bf8d8b0b52c6d0f34deb116cdbd1eb6ef5bb02fa95c0b",
+          "id": "androidx.compose.runtime:runtime-retain-android:1.13.1",
+          "sha256": "aaa94e4f3edc8152cc78b95dababefab433c21bbd0e76db52f7a8a2d2910fe7d",
           "type": "aar"
         }
       ],
       "group": "androidx.compose.runtime",
-      "id": "androidx.compose.runtime:runtime-retain-android:1.13.0",
+      "id": "androidx.compose.runtime:runtime-retain-android:1.13.1",
       "kind": "maven",
       "licenseDeclarations": [
         {
-          "declaredBy": "androidx.compose.runtime:runtime-retain-android:1.13.0",
-          "evidence": "evidence/poms/androidx.compose.runtime__runtime-retain-android__1.13.0.pom",
+          "declaredBy": "androidx.compose.runtime:runtime-retain-android:1.13.1",
+          "evidence": "evidence/poms/androidx.compose.runtime__runtime-retain-android__1.13.1.pom",
           "id": "Apache-2.0",
           "name": "The Apache Software License, Version 2.0",
           "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
@@ -1168,11 +1168,11 @@
       "links": [
         {
           "label": "项目主页",
-          "url": "https://developer.android.com/jetpack/androidx/releases/compose-runtime#1.13.0"
+          "url": "https://developer.android.com/jetpack/androidx/releases/compose-runtime#1.13.1"
         },
         {
           "label": "精确版本 POM",
-          "url": "https://dl.google.com/dl/android/maven2/androidx/compose/runtime/runtime-retain-android/1.13.0/runtime-retain-android-1.13.0.pom"
+          "url": "https://dl.google.com/dl/android/maven2/androidx/compose/runtime/runtime-retain-android/1.13.1/runtime-retain-android-1.13.1.pom"
         }
       ],
       "name": "Compose Runtime Retain",
@@ -1188,29 +1188,29 @@
           "kind": "license",
           "path": "texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
           "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
-          "source": "androidx.compose.runtime:runtime-retain-android:1.13.0/runtime-retain.aar!/META-INF/androidx/compose/runtime/runtime-retain/LICENSE.txt",
+          "source": "androidx.compose.runtime:runtime-retain-android:1.13.1/runtime-retain.aar!/META-INF/androidx/compose/runtime/runtime-retain/LICENSE.txt",
           "title": "LICENSE.txt"
         }
       ],
-      "version": "1.13.0"
+      "version": "1.13.1"
     },
     {
       "artifact": "runtime-saveable-android",
       "artifacts": [
         {
           "fileName": "runtime-saveable.aar",
-          "id": "androidx.compose.runtime:runtime-saveable-android:1.13.0",
-          "sha256": "b4adce846e4c5c5f557cb727897a329a46b8293d772b9f2f1be6e860b016ae49",
+          "id": "androidx.compose.runtime:runtime-saveable-android:1.13.1",
+          "sha256": "ed6bab1da36afa5b3d0937a33a3129727c4e9d53a8df0031f8db24a24b486af5",
           "type": "aar"
         }
       ],
       "group": "androidx.compose.runtime",
-      "id": "androidx.compose.runtime:runtime-saveable-android:1.13.0",
+      "id": "androidx.compose.runtime:runtime-saveable-android:1.13.1",
       "kind": "maven",
       "licenseDeclarations": [
         {
-          "declaredBy": "androidx.compose.runtime:runtime-saveable-android:1.13.0",
-          "evidence": "evidence/poms/androidx.compose.runtime__runtime-saveable-android__1.13.0.pom",
+          "declaredBy": "androidx.compose.runtime:runtime-saveable-android:1.13.1",
+          "evidence": "evidence/poms/androidx.compose.runtime__runtime-saveable-android__1.13.1.pom",
           "id": "Apache-2.0",
           "name": "The Apache Software License, Version 2.0",
           "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
@@ -1222,11 +1222,11 @@
       "links": [
         {
           "label": "项目主页",
-          "url": "https://developer.android.com/jetpack/androidx/releases/compose-runtime#1.13.0"
+          "url": "https://developer.android.com/jetpack/androidx/releases/compose-runtime#1.13.1"
         },
         {
           "label": "精确版本 POM",
-          "url": "https://dl.google.com/dl/android/maven2/androidx/compose/runtime/runtime-saveable-android/1.13.0/runtime-saveable-android-1.13.0.pom"
+          "url": "https://dl.google.com/dl/android/maven2/androidx/compose/runtime/runtime-saveable-android/1.13.1/runtime-saveable-android-1.13.1.pom"
         }
       ],
       "name": "Compose Saveable",
@@ -1242,29 +1242,29 @@
           "kind": "license",
           "path": "texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
           "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
-          "source": "androidx.compose.runtime:runtime-saveable-android:1.13.0/runtime-saveable.aar!/META-INF/androidx/compose/runtime/runtime-saveable/LICENSE.txt",
+          "source": "androidx.compose.runtime:runtime-saveable-android:1.13.1/runtime-saveable.aar!/META-INF/androidx/compose/runtime/runtime-saveable/LICENSE.txt",
           "title": "LICENSE.txt"
         }
       ],
-      "version": "1.13.0"
+      "version": "1.13.1"
     },
     {
       "artifact": "ui-android",
       "artifacts": [
         {
           "fileName": "ui.aar",
-          "id": "androidx.compose.ui:ui-android:1.13.0",
-          "sha256": "b5d23c05886f9c441e3cb004f8ac4614f96e9c1901795742bd9ddb5b8bad1b61",
+          "id": "androidx.compose.ui:ui-android:1.13.1",
+          "sha256": "f8794175155520e06cbdff2e16d6bbe7a36e91710dd58f67ffb4cb1db30e2929",
           "type": "aar"
         }
       ],
       "group": "androidx.compose.ui",
-      "id": "androidx.compose.ui:ui-android:1.13.0",
+      "id": "androidx.compose.ui:ui-android:1.13.1",
       "kind": "maven",
       "licenseDeclarations": [
         {
-          "declaredBy": "androidx.compose.ui:ui-android:1.13.0",
-          "evidence": "evidence/poms/androidx.compose.ui__ui-android__1.13.0.pom",
+          "declaredBy": "androidx.compose.ui:ui-android:1.13.1",
+          "evidence": "evidence/poms/androidx.compose.ui__ui-android__1.13.1.pom",
           "id": "Apache-2.0",
           "name": "The Apache Software License, Version 2.0",
           "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
@@ -1276,11 +1276,11 @@
       "links": [
         {
           "label": "项目主页",
-          "url": "https://developer.android.com/jetpack/androidx/releases/compose-ui#1.13.0"
+          "url": "https://developer.android.com/jetpack/androidx/releases/compose-ui#1.13.1"
         },
         {
           "label": "精确版本 POM",
-          "url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-android/1.13.0/ui-android-1.13.0.pom"
+          "url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-android/1.13.1/ui-android-1.13.1.pom"
         }
       ],
       "name": "Compose UI",
@@ -1296,29 +1296,29 @@
           "kind": "license",
           "path": "texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
           "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
-          "source": "androidx.compose.ui:ui-android:1.13.0/ui.aar!/META-INF/androidx/compose/ui/ui/LICENSE.txt",
+          "source": "androidx.compose.ui:ui-android:1.13.1/ui.aar!/META-INF/androidx/compose/ui/ui/LICENSE.txt",
           "title": "LICENSE.txt"
         }
       ],
-      "version": "1.13.0"
+      "version": "1.13.1"
     },
     {
       "artifact": "ui-geometry-android",
       "artifacts": [
         {
           "fileName": "ui-geometry.aar",
-          "id": "androidx.compose.ui:ui-geometry-android:1.13.0",
-          "sha256": "d86f77f8f78b27c50755753d3e68bf4215c7071f9ee9ce6d3335f30b91eb0b18",
+          "id": "androidx.compose.ui:ui-geometry-android:1.13.1",
+          "sha256": "1037ce0bf6112e29adb024fd45a448362d13d7a71f5bd17e7ae1f7cadc64ab39",
           "type": "aar"
         }
       ],
       "group": "androidx.compose.ui",
-      "id": "androidx.compose.ui:ui-geometry-android:1.13.0",
+      "id": "androidx.compose.ui:ui-geometry-android:1.13.1",
       "kind": "maven",
       "licenseDeclarations": [
         {
-          "declaredBy": "androidx.compose.ui:ui-geometry-android:1.13.0",
-          "evidence": "evidence/poms/androidx.compose.ui__ui-geometry-android__1.13.0.pom",
+          "declaredBy": "androidx.compose.ui:ui-geometry-android:1.13.1",
+          "evidence": "evidence/poms/androidx.compose.ui__ui-geometry-android__1.13.1.pom",
           "id": "Apache-2.0",
           "name": "The Apache Software License, Version 2.0",
           "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
@@ -1330,11 +1330,11 @@
       "links": [
         {
           "label": "项目主页",
-          "url": "https://developer.android.com/jetpack/androidx/releases/compose-ui#1.13.0"
+          "url": "https://developer.android.com/jetpack/androidx/releases/compose-ui#1.13.1"
         },
         {
           "label": "精确版本 POM",
-          "url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-geometry-android/1.13.0/ui-geometry-android-1.13.0.pom"
+          "url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-geometry-android/1.13.1/ui-geometry-android-1.13.1.pom"
         }
       ],
       "name": "Compose Geometry",
@@ -1350,29 +1350,29 @@
           "kind": "license",
           "path": "texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
           "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
-          "source": "androidx.compose.ui:ui-geometry-android:1.13.0/ui-geometry.aar!/META-INF/androidx/compose/ui/ui-geometry/LICENSE.txt",
+          "source": "androidx.compose.ui:ui-geometry-android:1.13.1/ui-geometry.aar!/META-INF/androidx/compose/ui/ui-geometry/LICENSE.txt",
           "title": "LICENSE.txt"
         }
       ],
-      "version": "1.13.0"
+      "version": "1.13.1"
     },
     {
       "artifact": "ui-graphics-android",
       "artifacts": [
         {
           "fileName": "ui-graphics.aar",
-          "id": "androidx.compose.ui:ui-graphics-android:1.13.0",
-          "sha256": "4b0db977082ad677338f471a2b97776162e7fcbf578c74a55af712c843cc5917",
+          "id": "androidx.compose.ui:ui-graphics-android:1.13.1",
+          "sha256": "9e08311527120c308670e422b291fe034be8ff282958cef4414bdbb36072ad4c",
           "type": "aar"
         }
       ],
       "group": "androidx.compose.ui",
-      "id": "androidx.compose.ui:ui-graphics-android:1.13.0",
+      "id": "androidx.compose.ui:ui-graphics-android:1.13.1",
       "kind": "maven",
       "licenseDeclarations": [
         {
-          "declaredBy": "androidx.compose.ui:ui-graphics-android:1.13.0",
-          "evidence": "evidence/poms/androidx.compose.ui__ui-graphics-android__1.13.0.pom",
+          "declaredBy": "androidx.compose.ui:ui-graphics-android:1.13.1",
+          "evidence": "evidence/poms/androidx.compose.ui__ui-graphics-android__1.13.1.pom",
           "id": "Apache-2.0",
           "name": "The Apache Software License, Version 2.0",
           "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
@@ -1384,11 +1384,11 @@
       "links": [
         {
           "label": "项目主页",
-          "url": "https://developer.android.com/jetpack/androidx/releases/compose-ui#1.13.0"
+          "url": "https://developer.android.com/jetpack/androidx/releases/compose-ui#1.13.1"
         },
         {
           "label": "精确版本 POM",
-          "url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-graphics-android/1.13.0/ui-graphics-android-1.13.0.pom"
+          "url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-graphics-android/1.13.1/ui-graphics-android-1.13.1.pom"
         }
       ],
       "name": "Compose Graphics",
@@ -1404,29 +1404,29 @@
           "kind": "license",
           "path": "texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
           "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
-          "source": "androidx.compose.ui:ui-graphics-android:1.13.0/ui-graphics.aar!/META-INF/androidx/compose/ui/ui-graphics/LICENSE.txt",
+          "source": "androidx.compose.ui:ui-graphics-android:1.13.1/ui-graphics.aar!/META-INF/androidx/compose/ui/ui-graphics/LICENSE.txt",
           "title": "LICENSE.txt"
         }
       ],
-      "version": "1.13.0"
+      "version": "1.13.1"
     },
     {
       "artifact": "ui-text-android",
       "artifacts": [
         {
           "fileName": "ui-text.aar",
-          "id": "androidx.compose.ui:ui-text-android:1.13.0",
-          "sha256": "da7a21ac01fde97c5377926719e8731ee4035e30a9bde77fae8ec56d1a09d115",
+          "id": "androidx.compose.ui:ui-text-android:1.13.1",
+          "sha256": "95c7bf8dfbf5863c8c5d8afa82ad3228fc08e17fa65e353c12ea28a50138b406",
           "type": "aar"
         }
       ],
       "group": "androidx.compose.ui",
-      "id": "androidx.compose.ui:ui-text-android:1.13.0",
+      "id": "androidx.compose.ui:ui-text-android:1.13.1",
       "kind": "maven",
       "licenseDeclarations": [
         {
-          "declaredBy": "androidx.compose.ui:ui-text-android:1.13.0",
-          "evidence": "evidence/poms/androidx.compose.ui__ui-text-android__1.13.0.pom",
+          "declaredBy": "androidx.compose.ui:ui-text-android:1.13.1",
+          "evidence": "evidence/poms/androidx.compose.ui__ui-text-android__1.13.1.pom",
           "id": "Apache-2.0",
           "name": "The Apache Software License, Version 2.0",
           "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
@@ -1438,11 +1438,11 @@
       "links": [
         {
           "label": "项目主页",
-          "url": "https://developer.android.com/jetpack/androidx/releases/compose-ui#1.13.0"
+          "url": "https://developer.android.com/jetpack/androidx/releases/compose-ui#1.13.1"
         },
         {
           "label": "精确版本 POM",
-          "url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-text-android/1.13.0/ui-text-android-1.13.0.pom"
+          "url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-text-android/1.13.1/ui-text-android-1.13.1.pom"
         }
       ],
       "name": "Compose UI Text",
@@ -1458,29 +1458,29 @@
           "kind": "license",
           "path": "texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
           "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
-          "source": "androidx.compose.ui:ui-text-android:1.13.0/ui-text.aar!/META-INF/androidx/compose/ui/ui-text/LICENSE.txt",
+          "source": "androidx.compose.ui:ui-text-android:1.13.1/ui-text.aar!/META-INF/androidx/compose/ui/ui-text/LICENSE.txt",
           "title": "LICENSE.txt"
         }
       ],
-      "version": "1.13.0"
+      "version": "1.13.1"
     },
     {
       "artifact": "ui-tooling-preview-android",
       "artifacts": [
         {
           "fileName": "ui-tooling-preview.aar",
-          "id": "androidx.compose.ui:ui-tooling-preview-android:1.13.0",
-          "sha256": "898124443aca4ad75450b1f0ed03244a3cc340f028631eb2b827b41dd8fbe6a6",
+          "id": "androidx.compose.ui:ui-tooling-preview-android:1.13.1",
+          "sha256": "0c8bb8179553ad827225c1ce0d71532e19600d28e810e272373ac61c2cdd9de8",
           "type": "aar"
         }
       ],
       "group": "androidx.compose.ui",
-      "id": "androidx.compose.ui:ui-tooling-preview-android:1.13.0",
+      "id": "androidx.compose.ui:ui-tooling-preview-android:1.13.1",
       "kind": "maven",
       "licenseDeclarations": [
         {
-          "declaredBy": "androidx.compose.ui:ui-tooling-preview-android:1.13.0",
-          "evidence": "evidence/poms/androidx.compose.ui__ui-tooling-preview-android__1.13.0.pom",
+          "declaredBy": "androidx.compose.ui:ui-tooling-preview-android:1.13.1",
+          "evidence": "evidence/poms/androidx.compose.ui__ui-tooling-preview-android__1.13.1.pom",
           "id": "Apache-2.0",
           "name": "The Apache Software License, Version 2.0",
           "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
@@ -1492,11 +1492,11 @@
       "links": [
         {
           "label": "项目主页",
-          "url": "https://developer.android.com/jetpack/androidx/releases/compose-ui#1.13.0"
+          "url": "https://developer.android.com/jetpack/androidx/releases/compose-ui#1.13.1"
         },
         {
           "label": "精确版本 POM",
-          "url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-tooling-preview-android/1.13.0/ui-tooling-preview-android-1.13.0.pom"
+          "url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-tooling-preview-android/1.13.1/ui-tooling-preview-android-1.13.1.pom"
         }
       ],
       "name": "Compose UI Preview Tooling",
@@ -1512,29 +1512,29 @@
           "kind": "license",
           "path": "texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
           "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
-          "source": "androidx.compose.ui:ui-tooling-preview-android:1.13.0/ui-tooling-preview.aar!/META-INF/androidx/compose/ui/ui-tooling-preview/LICENSE.txt",
+          "source": "androidx.compose.ui:ui-tooling-preview-android:1.13.1/ui-tooling-preview.aar!/META-INF/androidx/compose/ui/ui-tooling-preview/LICENSE.txt",
           "title": "LICENSE.txt"
         }
       ],
-      "version": "1.13.0"
+      "version": "1.13.1"
     },
     {
       "artifact": "ui-unit-android",
       "artifacts": [
         {
           "fileName": "ui-unit.aar",
-          "id": "androidx.compose.ui:ui-unit-android:1.13.0",
-          "sha256": "51dbb2719c5ffca99fb96afc7531b22225a69d2c455677558a4c6a89f40fe70e",
+          "id": "androidx.compose.ui:ui-unit-android:1.13.1",
+          "sha256": "10fbc628a400dd2b2a29a416b34a73c9e40c20fd345ec1cff7715c164d7ed798",
           "type": "aar"
         }
       ],
       "group": "androidx.compose.ui",
-      "id": "androidx.compose.ui:ui-unit-android:1.13.0",
+      "id": "androidx.compose.ui:ui-unit-android:1.13.1",
       "kind": "maven",
       "licenseDeclarations": [
         {
-          "declaredBy": "androidx.compose.ui:ui-unit-android:1.13.0",
-          "evidence": "evidence/poms/androidx.compose.ui__ui-unit-android__1.13.0.pom",
+          "declaredBy": "androidx.compose.ui:ui-unit-android:1.13.1",
+          "evidence": "evidence/poms/androidx.compose.ui__ui-unit-android__1.13.1.pom",
           "id": "Apache-2.0",
           "name": "The Apache Software License, Version 2.0",
           "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
@@ -1546,11 +1546,11 @@
       "links": [
         {
           "label": "项目主页",
-          "url": "https://developer.android.com/jetpack/androidx/releases/compose-ui#1.13.0"
+          "url": "https://developer.android.com/jetpack/androidx/releases/compose-ui#1.13.1"
         },
         {
           "label": "精确版本 POM",
-          "url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-unit-android/1.13.0/ui-unit-android-1.13.0.pom"
+          "url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-unit-android/1.13.1/ui-unit-android-1.13.1.pom"
         }
       ],
       "name": "Compose Unit",
@@ -1566,29 +1566,29 @@
           "kind": "license",
           "path": "texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
           "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
-          "source": "androidx.compose.ui:ui-unit-android:1.13.0/ui-unit.aar!/META-INF/androidx/compose/ui/ui-unit/LICENSE.txt",
+          "source": "androidx.compose.ui:ui-unit-android:1.13.1/ui-unit.aar!/META-INF/androidx/compose/ui/ui-unit/LICENSE.txt",
           "title": "LICENSE.txt"
         }
       ],
-      "version": "1.13.0"
+      "version": "1.13.1"
     },
     {
       "artifact": "ui-util-android",
       "artifacts": [
         {
           "fileName": "ui-util.aar",
-          "id": "androidx.compose.ui:ui-util-android:1.13.0",
-          "sha256": "ef6862049e8eafc4e478e295aee38e015e11f6e35e3026c5ff45cdd626879f34",
+          "id": "androidx.compose.ui:ui-util-android:1.13.1",
+          "sha256": "130b04cb44767a1565e7adaf622733530dc7ca56ffae13d8bf30212c22325d9f",
           "type": "aar"
         }
       ],
       "group": "androidx.compose.ui",
-      "id": "androidx.compose.ui:ui-util-android:1.13.0",
+      "id": "androidx.compose.ui:ui-util-android:1.13.1",
       "kind": "maven",
       "licenseDeclarations": [
         {
-          "declaredBy": "androidx.compose.ui:ui-util-android:1.13.0",
-          "evidence": "evidence/poms/androidx.compose.ui__ui-util-android__1.13.0.pom",
+          "declaredBy": "androidx.compose.ui:ui-util-android:1.13.1",
+          "evidence": "evidence/poms/androidx.compose.ui__ui-util-android__1.13.1.pom",
           "id": "Apache-2.0",
           "name": "The Apache Software License, Version 2.0",
           "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
@@ -1600,11 +1600,11 @@
       "links": [
         {
           "label": "项目主页",
-          "url": "https://developer.android.com/jetpack/androidx/releases/compose-ui#1.13.0"
+          "url": "https://developer.android.com/jetpack/androidx/releases/compose-ui#1.13.1"
         },
         {
           "label": "精确版本 POM",
-          "url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-util-android/1.13.0/ui-util-android-1.13.0.pom"
+          "url": "https://dl.google.com/dl/android/maven2/androidx/compose/ui/ui-util-android/1.13.1/ui-util-android-1.13.1.pom"
         }
       ],
       "name": "Compose Util",
@@ -1620,11 +1620,11 @@
           "kind": "license",
           "path": "texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt",
           "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
-          "source": "androidx.compose.ui:ui-util-android:1.13.0/ui-util.aar!/META-INF/androidx/compose/ui/ui-util/LICENSE.txt",
+          "source": "androidx.compose.ui:ui-util-android:1.13.1/ui-util.aar!/META-INF/androidx/compose/ui/ui-util/LICENSE.txt",
           "title": "LICENSE.txt"
         }
       ],
-      "version": "1.13.0"
+      "version": "1.13.1"
     },
     {
       "artifact": "concurrent-futures-ktx",
@@ -4860,18 +4860,18 @@
       "artifacts": [
         {
           "fileName": "haze.aar",
-          "id": "dev.chrisbanes.haze:haze-android:2.1.0",
-          "sha256": "b55ee8fb8c1d59f7ca6f28c231d39908924e5f3901512d03dfbb66d3e1605f82",
+          "id": "dev.chrisbanes.haze:haze-android:2.2.0",
+          "sha256": "3ab2d779f29411daea084e90786ec56f813c34b93914c103733b5a0ef9ec3bc8",
           "type": "aar"
         }
       ],
       "group": "dev.chrisbanes.haze",
-      "id": "dev.chrisbanes.haze:haze-android:2.1.0",
+      "id": "dev.chrisbanes.haze:haze-android:2.2.0",
       "kind": "maven",
       "licenseDeclarations": [
         {
-          "declaredBy": "dev.chrisbanes.haze:haze-android:2.1.0",
-          "evidence": "evidence/poms/dev.chrisbanes.haze__haze-android__2.1.0.pom",
+          "declaredBy": "dev.chrisbanes.haze:haze-android:2.2.0",
+          "evidence": "evidence/poms/dev.chrisbanes.haze__haze-android__2.2.0.pom",
           "id": "Apache-2.0",
           "name": "The Apache Software License, Version 2.0",
           "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
@@ -4887,7 +4887,7 @@
         },
         {
           "label": "精确版本 POM",
-          "url": "https://repo.maven.apache.org/maven2/dev/chrisbanes/haze/haze-android/2.1.0/haze-android-2.1.0.pom"
+          "url": "https://repo.maven.apache.org/maven2/dev/chrisbanes/haze/haze-android/2.2.0/haze-android-2.2.0.pom"
         }
       ],
       "name": "Haze",
@@ -4900,25 +4900,25 @@
           "title": "Apache License 2.0"
         }
       ],
-      "version": "2.1.0"
+      "version": "2.2.0"
     },
     {
       "artifact": "haze-blur-android",
       "artifacts": [
         {
           "fileName": "haze-blur.aar",
-          "id": "dev.chrisbanes.haze:haze-blur-android:2.1.0",
-          "sha256": "346db708b7c9dd4c2c78170cdf1a597fd73f932ac2f0231c481e017e9b8935ef",
+          "id": "dev.chrisbanes.haze:haze-blur-android:2.2.0",
+          "sha256": "ecc51432fa1ce6daef1fca4039cef625e2a0b836e3e4b456487fe3a6264d124a",
           "type": "aar"
         }
       ],
       "group": "dev.chrisbanes.haze",
-      "id": "dev.chrisbanes.haze:haze-blur-android:2.1.0",
+      "id": "dev.chrisbanes.haze:haze-blur-android:2.2.0",
       "kind": "maven",
       "licenseDeclarations": [
         {
-          "declaredBy": "dev.chrisbanes.haze:haze-blur-android:2.1.0",
-          "evidence": "evidence/poms/dev.chrisbanes.haze__haze-blur-android__2.1.0.pom",
+          "declaredBy": "dev.chrisbanes.haze:haze-blur-android:2.2.0",
+          "evidence": "evidence/poms/dev.chrisbanes.haze__haze-blur-android__2.2.0.pom",
           "id": "Apache-2.0",
           "name": "The Apache Software License, Version 2.0",
           "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
@@ -4934,7 +4934,7 @@
         },
         {
           "label": "精确版本 POM",
-          "url": "https://repo.maven.apache.org/maven2/dev/chrisbanes/haze/haze-blur-android/2.1.0/haze-blur-android-2.1.0.pom"
+          "url": "https://repo.maven.apache.org/maven2/dev/chrisbanes/haze/haze-blur-android/2.2.0/haze-blur-android-2.2.0.pom"
         }
       ],
       "name": "Haze Blur",
@@ -4947,25 +4947,25 @@
           "title": "Apache License 2.0"
         }
       ],
-      "version": "2.1.0"
+      "version": "2.2.0"
     },
     {
       "artifact": "haze-utils-android",
       "artifacts": [
         {
           "fileName": "haze-utils.aar",
-          "id": "dev.chrisbanes.haze:haze-utils-android:2.1.0",
-          "sha256": "17f4054ea4643a3fc38ed46dd2a8dc906e1b2c2771190b56e18788eee37346e4",
+          "id": "dev.chrisbanes.haze:haze-utils-android:2.2.0",
+          "sha256": "dee62afe212d6dbc2c0940c20876dfacf27d82da4d0c79de319fe6a9dfb13248",
           "type": "aar"
         }
       ],
       "group": "dev.chrisbanes.haze",
-      "id": "dev.chrisbanes.haze:haze-utils-android:2.1.0",
+      "id": "dev.chrisbanes.haze:haze-utils-android:2.2.0",
       "kind": "maven",
       "licenseDeclarations": [
         {
-          "declaredBy": "dev.chrisbanes.haze:haze-utils-android:2.1.0",
-          "evidence": "evidence/poms/dev.chrisbanes.haze__haze-utils-android__2.1.0.pom",
+          "declaredBy": "dev.chrisbanes.haze:haze-utils-android:2.2.0",
+          "evidence": "evidence/poms/dev.chrisbanes.haze__haze-utils-android__2.2.0.pom",
           "id": "Apache-2.0",
           "name": "The Apache Software License, Version 2.0",
           "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
@@ -4981,7 +4981,7 @@
         },
         {
           "label": "精确版本 POM",
-          "url": "https://repo.maven.apache.org/maven2/dev/chrisbanes/haze/haze-utils-android/2.1.0/haze-utils-android-2.1.0.pom"
+          "url": "https://repo.maven.apache.org/maven2/dev/chrisbanes/haze/haze-utils-android/2.2.0/haze-utils-android-2.2.0.pom"
         }
       ],
       "name": "Haze Utils",
@@ -4994,7 +4994,7 @@
           "title": "Apache License 2.0"
         }
       ],
-      "version": "2.1.0"
+      "version": "2.2.0"
     },
     {
       "artifact": "coil-android",
@@ -6452,23 +6452,23 @@
     },
     {
       "bytes": 4945,
-      "path": "evidence/poms/androidx.compose.animation__animation-android__1.13.0.pom",
-      "sha256": "5e428062db7536949ec167cbd6df9cdcc1dcf20b933f44cd8aea867de2276c70"
+      "path": "evidence/poms/androidx.compose.animation__animation-android__1.13.1.pom",
+      "sha256": "2801354097334dd3af0ab382cbf938ffb9dec5df289fbacb3ee7a616fd029fba"
     },
     {
       "bytes": 4547,
-      "path": "evidence/poms/androidx.compose.animation__animation-core-android__1.13.0.pom",
-      "sha256": "976ed8b2da24d7b56b1ebe5a2504bcc89c15a68cdc0461b3b7910d1e91283f58"
+      "path": "evidence/poms/androidx.compose.animation__animation-core-android__1.13.1.pom",
+      "sha256": "4f5a96b8172d1bca31573f782d72391aaa583282b6d373ff1d5259e8ba20172c"
     },
     {
       "bytes": 4954,
-      "path": "evidence/poms/androidx.compose.foundation__foundation-android__1.13.0.pom",
-      "sha256": "6019dd70bd3373eea78d1767b2d31c2a6d5fdcb64218c9e639e8d6f255f76412"
+      "path": "evidence/poms/androidx.compose.foundation__foundation-android__1.13.1.pom",
+      "sha256": "5425d933be0341581225620dfbd4a582f4b0fe7a8dabd6d412bfc5efc45b3adf"
     },
     {
       "bytes": 4123,
-      "path": "evidence/poms/androidx.compose.foundation__foundation-layout-android__1.13.0.pom",
-      "sha256": "c23307d737014010e1d39894f17d8958692164024b35f1abbd8353dd1f6e3e91"
+      "path": "evidence/poms/androidx.compose.foundation__foundation-layout-android__1.13.1.pom",
+      "sha256": "4f7d9b9a8e2c5666af1121708f50761635d68452f184ee9faaea841b618a3bb9"
     },
     {
       "bytes": 6103,
@@ -6492,63 +6492,63 @@
     },
     {
       "bytes": 2939,
-      "path": "evidence/poms/androidx.compose.material__material-ripple-android__1.13.0.pom",
-      "sha256": "69b21ef04b5fdf9e8f4d24e078e918ab1c8bb919ca1021b2b75e0a922740ae76"
+      "path": "evidence/poms/androidx.compose.material__material-ripple-android__1.13.1.pom",
+      "sha256": "552da05aecf16306a1926f555040e570b1cc11d4b4644952f86b0a2dbf3ee7eb"
     },
     {
       "bytes": 4961,
-      "path": "evidence/poms/androidx.compose.runtime__runtime-android__1.13.0.pom",
-      "sha256": "198f605b3af41e662c4430b0cce896063dc183f9b6cd2be912f3134f3456911d"
+      "path": "evidence/poms/androidx.compose.runtime__runtime-android__1.13.1.pom",
+      "sha256": "bf9cde48e18ac05a3d066a19f7320d5942d14c292d6743b2359a4c7c97ca209c"
     },
     {
       "bytes": 3739,
-      "path": "evidence/poms/androidx.compose.runtime__runtime-annotation-android__1.13.0.pom",
-      "sha256": "c3771c6abc8a379c536ed93151b96ef392880529318ba446e2bcb673a3e36f33"
+      "path": "evidence/poms/androidx.compose.runtime__runtime-annotation-android__1.13.1.pom",
+      "sha256": "fbe42ff1179cfe5cfe84462b7c7133c58ed91b32f8614f597b6a84f203d63d5c"
     },
     {
       "bytes": 4381,
-      "path": "evidence/poms/androidx.compose.runtime__runtime-retain-android__1.13.0.pom",
-      "sha256": "f578f5cc96ae38054f059c76d685aa290ba6d4967afb50df046104b7133fa5ee"
+      "path": "evidence/poms/androidx.compose.runtime__runtime-retain-android__1.13.1.pom",
+      "sha256": "fda55c877da5add56f3dc42b163e9ee0c3f71c6ffb15685869ab38f595c7b2f5"
     },
     {
       "bytes": 4946,
-      "path": "evidence/poms/androidx.compose.runtime__runtime-saveable-android__1.13.0.pom",
-      "sha256": "5b53fdc38da095f236bd3ffb0bf98c806021bef0bef3817dc4811e854ebee5a5"
+      "path": "evidence/poms/androidx.compose.runtime__runtime-saveable-android__1.13.1.pom",
+      "sha256": "eff83aa9b0c06f4086acd5b0a8ae79b141d916a5f8a4e8fce5befbbbc598affd"
     },
     {
       "bytes": 11031,
-      "path": "evidence/poms/androidx.compose.ui__ui-android__1.13.0.pom",
-      "sha256": "df44b540314b4b22bc9cee75713ce4d86778faa6e4254d31acbd57295f7d01a7"
+      "path": "evidence/poms/androidx.compose.ui__ui-android__1.13.1.pom",
+      "sha256": "3113c85a95419678d4322a1753ea9f151d68573e41ae9cf9d7e5c2ed6616eef8"
     },
     {
       "bytes": 5747,
-      "path": "evidence/poms/androidx.compose.ui__ui-geometry-android__1.13.0.pom",
-      "sha256": "f95e472f1ff9e230aee3ee527eb48cf3d445fc4218c9dde94582834e403f329b"
+      "path": "evidence/poms/androidx.compose.ui__ui-geometry-android__1.13.1.pom",
+      "sha256": "d38d680d896b4db133881dac57ab64762413fe6d71de09c447b16dfb86a25f6f"
     },
     {
       "bytes": 6729,
-      "path": "evidence/poms/androidx.compose.ui__ui-graphics-android__1.13.0.pom",
-      "sha256": "264d4f5638b771a77fa1451733c4c6c338a82d3a20eb7410bedfee61132684c2"
+      "path": "evidence/poms/androidx.compose.ui__ui-graphics-android__1.13.1.pom",
+      "sha256": "504ec05b245f5b507249bacd52c4ac63acf3da48c7f1e4eacb4a65b3280715e1"
     },
     {
       "bytes": 7378,
-      "path": "evidence/poms/androidx.compose.ui__ui-text-android__1.13.0.pom",
-      "sha256": "7153495bff64b8b9ddbecc0b490d0f34d2c5747515fc93b505be22254928b03c"
+      "path": "evidence/poms/androidx.compose.ui__ui-text-android__1.13.1.pom",
+      "sha256": "23a3a72b1ccfc14ae1f1607f22f3aba03f69f4bff77726de60931421859f61e4"
     },
     {
       "bytes": 5606,
-      "path": "evidence/poms/androidx.compose.ui__ui-tooling-preview-android__1.13.0.pom",
-      "sha256": "d7c7ef38c935c623eee91730cd1c4a026ba24ad3076aea2c5e588c3e981d2af5"
+      "path": "evidence/poms/androidx.compose.ui__ui-tooling-preview-android__1.13.1.pom",
+      "sha256": "54eaab087ebeca992d641dac8fc93bdeba13f5f915e1ea0f30edf8d9d0f768fd"
     },
     {
       "bytes": 6531,
-      "path": "evidence/poms/androidx.compose.ui__ui-unit-android__1.13.0.pom",
-      "sha256": "ca15c0262488a192fc2a5cb2848427cc5efb8a6a565d7b027110b7614ef50b70"
+      "path": "evidence/poms/androidx.compose.ui__ui-unit-android__1.13.1.pom",
+      "sha256": "0b46cca48c5e1c0da6514e163b0409996384c64e597985ed166e62b1a9c8ef6e"
     },
     {
       "bytes": 5745,
-      "path": "evidence/poms/androidx.compose.ui__ui-util-android__1.13.0.pom",
-      "sha256": "4258949a2e23422bfb93d97a4b27f39f5c619b61cbdb6e05377d4954f56a8da1"
+      "path": "evidence/poms/androidx.compose.ui__ui-util-android__1.13.1.pom",
+      "sha256": "64f9abb85f3c3699f2331c251d33504d612a7ec65f4ccab34d81baa99b2024c9"
     },
     {
       "bytes": 2516,
@@ -6881,19 +6881,19 @@
       "sha256": "6457712bf7dfdfa0d1b25a303600288c34a1ff8613d55c24c8c99bcc63301dd0"
     },
     {
-      "bytes": 2856,
-      "path": "evidence/poms/dev.chrisbanes.haze__haze-android__2.1.0.pom",
-      "sha256": "99c31b7aa412b2ac769667be5dd0932128dad8df532736ca874dc86e6258e1d7"
+      "bytes": 2670,
+      "path": "evidence/poms/dev.chrisbanes.haze__haze-android__2.2.0.pom",
+      "sha256": "5a73baae7fe84fc64334f24d134c918e7d151d179bd840b5c18bd5c488b5509a"
     },
     {
       "bytes": 2827,
-      "path": "evidence/poms/dev.chrisbanes.haze__haze-blur-android__2.1.0.pom",
-      "sha256": "0a8a546657651bb0f1f7b3e16115c60b40e5243bdd31219d9b32c50205630993"
+      "path": "evidence/poms/dev.chrisbanes.haze__haze-blur-android__2.2.0.pom",
+      "sha256": "5cac639ff0e4be2bffd3cfa82158ce5a97e3cb4bb86e3ef27197532217b4904a"
     },
     {
       "bytes": 2100,
-      "path": "evidence/poms/dev.chrisbanes.haze__haze-utils-android__2.1.0.pom",
-      "sha256": "b1c52f8d1f2b0e55a401975bb86cc97de6cdbb0cd6ec9dd91c918cf01538917a"
+      "path": "evidence/poms/dev.chrisbanes.haze__haze-utils-android__2.2.0.pom",
+      "sha256": "253b19ab14e9b94b8ab5f5b9b43be38f573198ce8552b6f32914df797dea6d0b"
     },
     {
       "bytes": 1952,

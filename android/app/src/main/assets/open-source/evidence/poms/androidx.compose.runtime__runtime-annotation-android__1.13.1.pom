@@ -8,11 +8,11 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>androidx.compose.runtime</groupId>
   <artifactId>runtime-annotation-android</artifactId>
-  <version>1.13.0</version>
+  <version>1.13.1</version>
   <packaging>aar</packaging>
   <name>Compose Runtime Annotation</name>
   <description>Provides Compose-specific annotations used by the compiler and tooling</description>
-  <url>https://developer.android.com/jetpack/androidx/releases/compose-runtime#1.13.0</url>
+  <url>https://developer.android.com/jetpack/androidx/releases/compose-runtime#1.13.1</url>
   <inceptionYear>2025</inceptionYear>
   <organization>
     <name>The Android Open Source Project</name>
@@ -38,52 +38,52 @@
       <dependency>
         <groupId>androidx.compose.runtime</groupId>
         <artifactId>runtime</artifactId>
-        <version>1.13.0</version>
+        <version>1.13.1</version>
       </dependency>
       <dependency>
         <groupId>androidx.compose.runtime</groupId>
         <artifactId>runtime-lint</artifactId>
-        <version>1.13.0</version>
+        <version>1.13.1</version>
       </dependency>
       <dependency>
         <groupId>androidx.compose.runtime</groupId>
         <artifactId>runtime-livedata</artifactId>
-        <version>1.13.0</version>
+        <version>1.13.1</version>
       </dependency>
       <dependency>
         <groupId>androidx.compose.runtime</groupId>
         <artifactId>runtime-retain</artifactId>
-        <version>1.13.0</version>
+        <version>1.13.1</version>
       </dependency>
       <dependency>
         <groupId>androidx.compose.runtime</groupId>
         <artifactId>runtime-retain-lint</artifactId>
-        <version>1.13.0</version>
+        <version>1.13.1</version>
       </dependency>
       <dependency>
         <groupId>androidx.compose.runtime</groupId>
         <artifactId>runtime-tracing</artifactId>
-        <version>1.13.0</version>
+        <version>1.13.1</version>
       </dependency>
       <dependency>
         <groupId>androidx.compose.runtime</groupId>
         <artifactId>runtime-rxjava2</artifactId>
-        <version>1.13.0</version>
+        <version>1.13.1</version>
       </dependency>
       <dependency>
         <groupId>androidx.compose.runtime</groupId>
         <artifactId>runtime-rxjava3</artifactId>
-        <version>1.13.0</version>
+        <version>1.13.1</version>
       </dependency>
       <dependency>
         <groupId>androidx.compose.runtime</groupId>
         <artifactId>runtime-saveable</artifactId>
-        <version>1.13.0</version>
+        <version>1.13.1</version>
       </dependency>
       <dependency>
         <groupId>androidx.compose.runtime</groupId>
         <artifactId>runtime-saveable-lint</artifactId>
-        <version>1.13.0</version>
+        <version>1.13.1</version>
       </dependency>
     </dependencies>
   </dependencyManagement>

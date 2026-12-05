@@ -68,26 +68,26 @@
     },
     {
       "fileName": "animation.aar",
-      "id": "androidx.compose.animation:animation-android:1.13.0",
-      "sha256": "2ee220773b320285f19ae6234c01912e46aaf10eda55a7099875e4f9f22ce873",
+      "id": "androidx.compose.animation:animation-android:1.13.1",
+      "sha256": "c2e72e00cc93b0896806988712bcbc5b76cafcb7ad1c8649b67453d92efc8300",
       "type": "aar"
     },
     {
       "fileName": "animation-core.aar",
-      "id": "androidx.compose.animation:animation-core-android:1.13.0",
-      "sha256": "2b8fc2beedd30bff72faeb44515110ad5c0b651304dcf5b25fc61f251d589b79",
+      "id": "androidx.compose.animation:animation-core-android:1.13.1",
+      "sha256": "dae3960050695b3f73a9eb685eeacfdcafecf460a85a9c2a8582685411c6eeea",
       "type": "aar"
     },
     {
       "fileName": "foundation.aar",
-      "id": "androidx.compose.foundation:foundation-android:1.13.0",
-      "sha256": "9c97dbb937321607311a081ac095551f160293b78624df51129e17b25b627f2c",
+      "id": "androidx.compose.foundation:foundation-android:1.13.1",
+      "sha256": "e591e63ca950ae6d8caa0134e12bf5be76915d3e50fe1adb58aeb001849e49ee",
       "type": "aar"
     },
     {
       "fileName": "foundation-layout.aar",
-      "id": "androidx.compose.foundation:foundation-layout-android:1.13.0",
-      "sha256": "32d2dd25683e8b18fd88370241072acab1cf275646e37cfb6b7677f52e107975",
+      "id": "androidx.compose.foundation:foundation-layout-android:1.13.1",
+      "sha256": "db923ea4ed384175d801a23c796fc31fd9f72821fa3160fe0a308fea3d56dc6f",
       "type": "aar"
     },
     {
@@ -116,74 +116,74 @@
     },
     {
       "fileName": "material-ripple.aar",
-      "id": "androidx.compose.material:material-ripple-android:1.13.0",
-      "sha256": "c031c2416a283f8a7f58a969149c4247250237a194218fee4a9ff56cbd250cc2",
+      "id": "androidx.compose.material:material-ripple-android:1.13.1",
+      "sha256": "06c56428fbcd7f8bfd1ca2e4667fba374e790143165f66829e0987781fb83c7f",
       "type": "aar"
     },
     {
       "fileName": "runtime.aar",
-      "id": "androidx.compose.runtime:runtime-android:1.13.0",
-      "sha256": "39caa686185abd9b3366c04eb4691eb38828af9469d5df1cd6455b89d3b43bd3",
+      "id": "androidx.compose.runtime:runtime-android:1.13.1",
+      "sha256": "245e70e0f13d63b590cbe165704cc8158d241ee726525844bc2277bffa9b4c99",
       "type": "aar"
     },
     {
       "fileName": "runtime-annotation.aar",
-      "id": "androidx.compose.runtime:runtime-annotation-android:1.13.0",
-      "sha256": "e2a54a464a34924dd824d54c4208cc69b3765adc981ad773bdc11297b1ce0781",
+      "id": "androidx.compose.runtime:runtime-annotation-android:1.13.1",
+      "sha256": "3084d96cdbf2f1f6d7783bc12c38928cca55328ef4045e9bee6f9ea5409f94a0",
       "type": "aar"
     },
     {
       "fileName": "runtime-retain.aar",
-      "id": "androidx.compose.runtime:runtime-retain-android:1.13.0",
-      "sha256": "cdd5001eaf098540aa7bf8d8b0b52c6d0f34deb116cdbd1eb6ef5bb02fa95c0b",
+      "id": "androidx.compose.runtime:runtime-retain-android:1.13.1",
+      "sha256": "aaa94e4f3edc8152cc78b95dababefab433c21bbd0e76db52f7a8a2d2910fe7d",
       "type": "aar"
     },
     {
       "fileName": "runtime-saveable.aar",
-      "id": "androidx.compose.runtime:runtime-saveable-android:1.13.0",
-      "sha256": "b4adce846e4c5c5f557cb727897a329a46b8293d772b9f2f1be6e860b016ae49",
+      "id": "androidx.compose.runtime:runtime-saveable-android:1.13.1",
+      "sha256": "ed6bab1da36afa5b3d0937a33a3129727c4e9d53a8df0031f8db24a24b486af5",
       "type": "aar"
     },
     {
       "fileName": "ui.aar",
-      "id": "androidx.compose.ui:ui-android:1.13.0",
-      "sha256": "b5d23c05886f9c441e3cb004f8ac4614f96e9c1901795742bd9ddb5b8bad1b61",
+      "id": "androidx.compose.ui:ui-android:1.13.1",
+      "sha256": "f8794175155520e06cbdff2e16d6bbe7a36e91710dd58f67ffb4cb1db30e2929",
       "type": "aar"
     },
     {
       "fileName": "ui-geometry.aar",
-      "id": "androidx.compose.ui:ui-geometry-android:1.13.0",
-      "sha256": "d86f77f8f78b27c50755753d3e68bf4215c7071f9ee9ce6d3335f30b91eb0b18",
+      "id": "androidx.compose.ui:ui-geometry-android:1.13.1",
+      "sha256": "1037ce0bf6112e29adb024fd45a448362d13d7a71f5bd17e7ae1f7cadc64ab39",
       "type": "aar"
     },
     {
       "fileName": "ui-graphics.aar",
-      "id": "androidx.compose.ui:ui-graphics-android:1.13.0",
-      "sha256": "4b0db977082ad677338f471a2b97776162e7fcbf578c74a55af712c843cc5917",
+      "id": "androidx.compose.ui:ui-graphics-android:1.13.1",
+      "sha256": "9e08311527120c308670e422b291fe034be8ff282958cef4414bdbb36072ad4c",
       "type": "aar"
     },
     {
       "fileName": "ui-text.aar",
-      "id": "androidx.compose.ui:ui-text-android:1.13.0",
-      "sha256": "da7a21ac01fde97c5377926719e8731ee4035e30a9bde77fae8ec56d1a09d115",
+      "id": "androidx.compose.ui:ui-text-android:1.13.1",
+      "sha256": "95c7bf8dfbf5863c8c5d8afa82ad3228fc08e17fa65e353c12ea28a50138b406",
       "type": "aar"
     },
     {
       "fileName": "ui-tooling-preview.aar",
-      "id": "androidx.compose.ui:ui-tooling-preview-android:1.13.0",
-      "sha256": "898124443aca4ad75450b1f0ed03244a3cc340f028631eb2b827b41dd8fbe6a6",
+      "id": "androidx.compose.ui:ui-tooling-preview-android:1.13.1",
+      "sha256": "0c8bb8179553ad827225c1ce0d71532e19600d28e810e272373ac61c2cdd9de8",
       "type": "aar"
     },
     {
       "fileName": "ui-unit.aar",
-      "id": "androidx.compose.ui:ui-unit-android:1.13.0",
-      "sha256": "51dbb2719c5ffca99fb96afc7531b22225a69d2c455677558a4c6a89f40fe70e",
+      "id": "androidx.compose.ui:ui-unit-android:1.13.1",
+      "sha256": "10fbc628a400dd2b2a29a416b34a73c9e40c20fd345ec1cff7715c164d7ed798",
       "type": "aar"
     },
     {
       "fileName": "ui-util.aar",
-      "id": "androidx.compose.ui:ui-util-android:1.13.0",
-      "sha256": "ef6862049e8eafc4e478e295aee38e015e11f6e35e3026c5ff45cdd626879f34",
+      "id": "androidx.compose.ui:ui-util-android:1.13.1",
+      "sha256": "130b04cb44767a1565e7adaf622733530dc7ca56ffae13d8bf30212c22325d9f",
       "type": "aar"
     },
     {
@@ -572,20 +572,20 @@
     },
     {
       "fileName": "haze.aar",
-      "id": "dev.chrisbanes.haze:haze-android:2.1.0",
-      "sha256": "b55ee8fb8c1d59f7ca6f28c231d39908924e5f3901512d03dfbb66d3e1605f82",
+      "id": "dev.chrisbanes.haze:haze-android:2.2.0",
+      "sha256": "3ab2d779f29411daea084e90786ec56f813c34b93914c103733b5a0ef9ec3bc8",
       "type": "aar"
     },
     {
       "fileName": "haze-blur.aar",
-      "id": "dev.chrisbanes.haze:haze-blur-android:2.1.0",
-      "sha256": "346db708b7c9dd4c2c78170cdf1a597fd73f932ac2f0231c481e017e9b8935ef",
+      "id": "dev.chrisbanes.haze:haze-blur-android:2.2.0",
+      "sha256": "ecc51432fa1ce6daef1fca4039cef625e2a0b836e3e4b456487fe3a6264d124a",
       "type": "aar"
     },
     {
       "fileName": "haze-utils.aar",
-      "id": "dev.chrisbanes.haze:haze-utils-android:2.1.0",
-      "sha256": "17f4054ea4643a3fc38ed46dd2a8dc906e1b2c2771190b56e18788eee37346e4",
+      "id": "dev.chrisbanes.haze:haze-utils-android:2.2.0",
+      "sha256": "dee62afe212d6dbc2c0940c20876dfacf27d82da4d0c79de319fe6a9dfb13248",
       "type": "aar"
     },
     {

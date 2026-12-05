@@ -7,11 +7,11 @@
   <!-- do_not_remove: published-with-gradle-metadata -->
   <modelVersion>4.0.0</modelVersion>
   <groupId>dev.chrisbanes.haze</groupId>
-  <artifactId>haze-utils-android</artifactId>
-  <version>2.1.0</version>
+  <artifactId>haze-android</artifactId>
+  <version>2.2.0</version>
   <packaging>aar</packaging>
-  <name>Haze Utils</name>
-  <description>Common utilities for the Haze library</description>
+  <name>Haze</name>
+  <description>Haze</description>
   <url>https://github.com/chrisbanes/haze/</url>
   <licenses>
     <license>
@@ -33,6 +33,12 @@
   </scm>
   <dependencies>
     <dependency>
+      <groupId>org.jetbrains.compose.animation</groupId>
+      <artifactId>animation-core-android</artifactId>
+      <version>1.12.2</version>
+      <scope>compile</scope>
+    </dependency>
+    <dependency>
       <groupId>org.jetbrains.compose.ui</groupId>
       <artifactId>ui-android</artifactId>
       <version>1.12.2</version>
@@ -45,9 +51,21 @@
       <scope>compile</scope>
     </dependency>
     <dependency>
-      <groupId>androidx.tracing</groupId>
-      <artifactId>tracing-ktx</artifactId>
-      <version>2.0.5</version>
+      <groupId>androidx.activity</groupId>
+      <artifactId>activity</artifactId>
+      <version>1.13.0</version>
+      <scope>runtime</scope>
+    </dependency>
+    <dependency>
+      <groupId>dev.chrisbanes.haze</groupId>
+      <artifactId>haze-utils-android</artifactId>
+      <version>2.2.0</version>
+      <scope>runtime</scope>
+    </dependency>
+    <dependency>
+      <groupId>org.jetbrains.androidx.lifecycle</groupId>
+      <artifactId>lifecycle-runtime-compose-android</artifactId>
+      <version>2.11.0</version>
       <scope>runtime</scope>
     </dependency>
   </dependencies>
