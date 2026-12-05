@@ -8,7 +8,7 @@
 
 ## 构建
 
-需要 Python 3.12+、make、pkg-config、Android SDK、锁定 NDK 30.0.16248370 和 CMake 3.22.1。Meson、Ninja、Jinja2、MarkupSafe 的版本在锁文件中固定，由构建脚本安装到缓存内的独立 Python 环境。当前 ABI 为 arm64-v8a、最低 API 26，所有共享库支持 16 KiB 内存页。
+需要 Python 3.12+、make、pkg-config、Android SDK、锁定 NDK 30.0.16248370 和 CMake 4.1.2。Meson、Ninja、Jinja2、MarkupSafe 的版本在锁文件中固定，由构建脚本安装到缓存内的独立 Python 环境。当前 ABI 为 arm64-v8a、最低 API 26，所有共享库支持 16 KiB 内存页。
 
 ```sh
 python3 android/ffmpeg/build_native.py --sdk /path/to/Android/Sdk --jobs 2

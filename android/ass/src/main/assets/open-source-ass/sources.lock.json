@@ -51,7 +51,7 @@
     },
     {
       "path": "build_native.py",
-      "sha256": "9129c0cebe7cb9406b2ae3fe2f37f0bba2088608e30df9be82c66958bf8fae24"
+      "sha256": "d2f61fdb1d2dc9b6421c59f8ec7ea53398b67799574c53637013b1e4b669b9f8"
     },
     {
       "path": "consumer-rules.pro",

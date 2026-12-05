@@ -40,8 +40,8 @@
   ],
   "sourceInputs": {
     "CMakeLists.txt": "b4b24b4ec45e50955d2938e8032a85b19aecc08bece46deb6b80df790ab2d15b",
-    "sources.lock.json": "32a889dd04caeccf55ada5ceb8954ae771903d5c8a8b3aa529fa34295760dcdc",
-    "build_native.py": "9129c0cebe7cb9406b2ae3fe2f37f0bba2088608e30df9be82c66958bf8fae24",
+    "sources.lock.json": "78299a2cc059dc0ba55d6eb17676ce2d09da89f21d041e72683dc2c25a7d6cae",
+    "build_native.py": "d2f61fdb1d2dc9b6421c59f8ec7ea53398b67799574c53637013b1e4b669b9f8",
     "build.gradle.kts": "734348472cd587150520be95ca93cebab78fec2e10a5bfff5ee8c809d5fe3a2e",
     "requirements-build.txt": "746ea600cc5e102de3f0bce7ab846e08e0963557ae451e9589db03b956f9adfa",
     "vendor/libass/ass_types.h": "b3ac4ad4d655f4d90e5e8d05cc2868ce17e5ff89ef1fe76cabcc8f3093e6134b",
@@ -66,6 +66,6 @@
     "liblinebreak.a": "9c082ced101dd149bbead84f55875d471b66b2b911a5eb301c22b5f4f6b95959",
     "libunibreak.a": "9c082ced101dd149bbead84f55875d471b66b2b911a5eb301c22b5f4f6b95959"
   },
-  "recipeSha256": "9129c0cebe7cb9406b2ae3fe2f37f0bba2088608e30df9be82c66958bf8fae24",
-  "sourceLockSha256": "32a889dd04caeccf55ada5ceb8954ae771903d5c8a8b3aa529fa34295760dcdc"
+  "recipeSha256": "d2f61fdb1d2dc9b6421c59f8ec7ea53398b67799574c53637013b1e4b669b9f8",
+  "sourceLockSha256": "78299a2cc059dc0ba55d6eb17676ce2d09da89f21d041e72683dc2c25a7d6cae"
 }

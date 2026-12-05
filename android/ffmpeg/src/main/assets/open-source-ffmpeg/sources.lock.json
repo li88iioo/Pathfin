@@ -159,7 +159,7 @@
     },
     {
       "path": "build.gradle.kts",
-      "sha256": "94be18af10a45530e0f19931f554a6579044d0bf3ccd0e3d0a19a0ccf34febe6"
+      "sha256": "4e1c755aebc8e1cd771472756c5a7ada97aaef82f92e1ac942ee10bcf29b37ac"
     },
     {
       "path": "src/main/cpp/pathfin_video_jni.cc",

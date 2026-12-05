@@ -103,7 +103,9 @@ def main() -> None:
     build_root = cache / "build/arm64-v8a"
     build = build_root / "ffmpeg"
     build.mkdir(parents=True, exist_ok=True)
-    env = dict(os.environ, SOURCE_DATE_EPOCH=str(EPOCH), LC_ALL="C.UTF-8")
+    # The upstream version scripts must read their release versions in an extracted archive.
+    env = dict(os.environ, SOURCE_DATE_EPOCH=str(EPOCH), LC_ALL="C.UTF-8",
+               GIT_CEILING_DIRECTORIES=str(cache.resolve() / "src"))
     venv = cache / "venv"
     env["PATH"] = str(venv / "bin") + os.pathsep + str(toolchain) + os.pathsep + env["PATH"]
     env["PKG_CONFIG_LIBDIR"] = str(prefix / "lib/pkgconfig")
@@ -190,10 +192,11 @@ def main() -> None:
     for feature, enabled in {"OPENGL": True, "DOVI": True, "VULKAN": False, "D3D11": False, "LIBDOVI": False, "GLSLANG": False, "SHADERC": False, "LCMS": False}.items():
         if bool(re.search(r"^#define PL_HAVE_" + feature + r"(?:\s+1)?\s*$", placebo_config, re.M)) != enabled:
             raise ValueError("Unexpected libplacebo build policy: " + feature)
-    cmake = args.sdk / "cmake/3.22.1/bin/cmake"
+    cmake_bin = args.sdk / "cmake/4.1.2/bin"
+    cmake = cmake_bin / "cmake"
     jni = HERE / "build-native/arm64-v8a"
     run("jni-configure", [cmake, "-S", HERE, "-B", jni, "-G", "Ninja",
-        "-DCMAKE_MAKE_PROGRAM=" + str(args.sdk / "cmake/3.22.1/bin/ninja"),
+        "-DCMAKE_MAKE_PROGRAM=" + str(cmake_bin / "ninja"),
         "-DCMAKE_TOOLCHAIN_FILE=" + str(ndk / "build/cmake/android.toolchain.cmake"),
         "-DANDROID_ABI=arm64-v8a", "-DANDROID_PLATFORM=android-26", "-DANDROID_STL=c++_static",
         "-DCMAKE_BUILD_TYPE=Release", "-DFFMPEG_PREFIX=" + str(prefix), "-DPATHFIN_LIBPLACEBO_PREFIX=" + str(prefix),

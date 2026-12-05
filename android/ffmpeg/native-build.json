@@ -40,11 +40,11 @@
     "MarkupSafe": "3.0.4"
   },
   "staticArchives": {
-    "libplacebo.a": "2ff12b6325ffa4f8728956a130fb59894ef9b7973c538c549b1d994a27d45e4b"
+    "libplacebo.a": "4f4fef6adabbc8344200440bc00cf1689200107e6130c9854cdcdac63d5412df"
   },
   "sourceInputs": {
     "CMakeLists.txt": "f0123053929ecc5417478cc43211b949e530523df5b71c241c44e340e43eb759",
-    "build.gradle.kts": "94be18af10a45530e0f19931f554a6579044d0bf3ccd0e3d0a19a0ccf34febe6",
+    "build.gradle.kts": "4e1c755aebc8e1cd771472756c5a7ada97aaef82f92e1ac942ee10bcf29b37ac",
     "src/main/cpp/ffmpeg_jni.cc": "7bd4a3d09cf1828543848a1abf271f984f665d25092c81c61a4fe4735879d3f0",
     "src/main/cpp/pathfin_video_jni.cc": "d96c6a7b84c7eac1338c5de464f730f11db8eeb8031a4cfc1e472df12c16980f",
     "src/main/cpp/pathfin_video_render.c": "0e0e7ec8a290d1fe1808d2ae5ea48e13c6ea7c3e5a46dc4def38be4c0f895632",
@@ -97,8 +97,8 @@
   "libraries": [
     {
       "file": "libavcodec.so",
-      "bytes": 4781248,
-      "sha256": "3987b349e52b10a1dcee1e58425a821f2b9237d6cd3125c1d27ee2ae42602912",
+      "bytes": 4781232,
+      "sha256": "de0db6fac23cebee56cbd548fa7e523797213f403ba1e02976e7fd0ec8e2e797",
       "loadAlignments": [
         16384,
         16384,
@@ -113,8 +113,8 @@
     },
     {
       "file": "libavutil.so",
-      "bytes": 746800,
-      "sha256": "a19571ec781abe775d5f390e9b536215062dd4adebf5b40dd7ad35f64fefacd8",
+      "bytes": 746784,
+      "sha256": "d4c8e57ff00c68b15b3e738efd59d76f43f524056dbc6ebfb4264f71e5edbe26",
       "loadAlignments": [
         16384,
         16384,
@@ -127,8 +127,8 @@
     },
     {
       "file": "libswresample.so",
-      "bytes": 100992,
-      "sha256": "cba317c60c3730c9c54132d532b74bd655100828ded9cdb121c7e7f67b00b43a",
+      "bytes": 100976,
+      "sha256": "3b34c5ca7c761b05027eba7ae6a8e9f44e6858eed8a45c0bbcdaf7e56095c5da",
       "loadAlignments": [
         16384,
         16384,
@@ -142,8 +142,8 @@
     },
     {
       "file": "libffmpegJNI.so",
-      "bytes": 763872,
-      "sha256": "bd607918265a38ccde0b684adf5ad9b3eb102fb18e4d39efb69c4a31da97f5d0",
+      "bytes": 763840,
+      "sha256": "036de66c51909a213796783464b1f6ae24d103b8e77f89267d52cda03f81e976",
       "loadAlignments": [
         16384,
         16384,
@@ -165,6 +165,6 @@
   ],
   "configSha256": "b8cf24aa4dc1afea1b60a385cdc50c3ea91fac6ef42efb5e8a499b7ecdd8e1cc",
   "componentConfigSha256": "e9317d218c14931ff06151402e47f9beaac2e63f6298b701ec68442ee83fafb2",
-  "recipeSha256": "1bf83f601191fdc31f67b36cf46a091492ea7c899b7b9c3d1f2cf2ccff46299b",
-  "sourceLockSha256": "a8be01b0cdcadbee6ce2518694e02fda94f41e44a6bb8551764c33334f50b07e"
+  "recipeSha256": "0c1c5efe26b698e5366fc2ca77fb1aff2b833c3ff0fc16c7732fa2e6bb44307c",
+  "sourceLockSha256": "394cf26341b37e47e6bc9ddc3789ae98b63482b354f6a0eaa6c2883be40f5e0c"
 }

@@ -140,7 +140,7 @@ class NativeSources:
                     files.add(path)
             # Ninja 在成功编译后把 .d 文件并入自身依赖数据库。
             if (compdb.parent / ".ninja_deps").is_file():
-                ninja = self.sdk / "cmake/3.22.1/bin/ninja"
+                ninja = self.cache / "venv/bin/ninja"
                 dependencies = subprocess.check_output([ninja, "-C", compdb.parent, "-t", "deps"], text=True)
                 for line in dependencies.splitlines():
                     if line.startswith("    "):
@@ -251,8 +251,13 @@ class NativeSources:
         for path in self.generated:
             files["build-config/" + path.relative_to(self.cache / "build").as_posix()] = path
         # 保留桥接 object，允许重新链接静态 LGPL 依赖。
-        for path in (self.module / "build-native/arm64-v8a").rglob("*.o"):
-            files["relink/" + path.relative_to(self.module / "build-native/arm64-v8a").as_posix()] = path
+        jni_build = self.module / "build-native/arm64-v8a"
+        library = "libffmpegJNI.so" if self.name == "ffmpeg" else "libpathfin_ass_jni.so"
+        inputs = subprocess.check_output([self.cache / "venv/bin/ninja", "-C", jni_build, "-t", "inputs", library], text=True)
+        objects = [name for name in inputs.splitlines() if name.endswith(".o")]
+        assert objects, f"{library} 缺少可重新链接的目标文件"
+        for name in objects:
+            files["relink/" + name] = jni_build / name
         inventory = {name: {"bytes": path.stat().st_size, "sha256": sha(path.read_bytes())} for name, path in sorted(files.items())}
         inventory_data = (json.dumps({"schemaVersion": 1, "files": inventory}, sort_keys=True, indent=2) + "\n").encode()
         output.parent.mkdir(parents=True, exist_ok=True)

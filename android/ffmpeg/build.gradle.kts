@@ -21,5 +21,5 @@ dependencies {
     compileOnly("org.jetbrains.kotlin:kotlin-annotations-jvm:2.4.21")
     api("androidx.media3:media3-decoder:1.11.1")
     api("androidx.media3:media3-exoplayer:1.11.1")
-    compileOnly("org.checkerframework:checker-qual:4.4.0")
+    compileOnly("org.checkerframework:checker-qual:4.5.0")
 }

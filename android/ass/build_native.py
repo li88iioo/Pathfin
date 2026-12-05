@@ -134,10 +134,10 @@ def main():
             run(name, command)
             run(name, ["meson", "compile", "-C", directory, "-j", str(args.jobs)])
             run(name, ["meson", "install", "-C", directory, "--no-rebuild"])
-    cmake = args.sdk / "cmake/3.22.1/bin/cmake"
+    cmake = args.sdk / "cmake/4.1.2/bin/cmake"
     jni = HERE / "build-native/arm64-v8a"
     run("jni-configure", [cmake, "-S", HERE, "-B", jni, "-G", "Ninja",
-        "-DCMAKE_MAKE_PROGRAM=" + str(args.sdk / "cmake/3.22.1/bin/ninja"),
+        "-DCMAKE_MAKE_PROGRAM=" + str(cmake.with_name("ninja")),
         "-DCMAKE_TOOLCHAIN_FILE=" + str(ndk / "build/cmake/android.toolchain.cmake"),
         "-DANDROID_ABI=arm64-v8a", "-DANDROID_PLATFORM=android-26", "-DANDROID_STL=c++_shared",
         "-DCMAKE_BUILD_TYPE=Release", "-DLIBASS_PREFIX=" + str(prefix),

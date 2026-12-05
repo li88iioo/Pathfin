@@ -30,7 +30,7 @@
 
 ## 原生构建与来源
 
-`python3 android/ass/build_native.py --sdk /path/to/Android/Sdk --jobs 2`，NDK 30.0.16248370、CMake 3.22.1、Android API26、ARM64。需要 Python 3.12+、make、pkg-config、autoconf、automake 与 libtool；锁定的 Meson / Ninja 安装在隔离构建环境。`--cache` 默认 `.superpowers/tmp/ass-native`，源码下载后先校验固定 SHA-256。
+`python3 android/ass/build_native.py --sdk /path/to/Android/Sdk --jobs 2`，NDK 30.0.16248370、CMake 4.1.2、Android API26、ARM64。需要 Python 3.12+、make、pkg-config、autoconf、automake 与 libtool；锁定的 Meson / Ninja 安装在隔离构建环境。`--cache` 默认 `.superpowers/tmp/ass-native`，源码下载后先校验固定 SHA-256。
 
 脚本从固定原始源码独立编译 libass、FreeType、FriBidi、HarfBuzz 和 libunibreak，将其静态链接入 `libpathfin_ass_jni.so`。字体通过内存和固定 Android 系统字体目录提供，不引入 fontconfig、网络或媒体引擎。ASS 模块唯一打包同 NDK 的 `libc++_shared.so`；音频 JNI 不依赖 C++ 运行时，不会重复打包。JNI 仅依赖该运行时及 Android 系统库，所有 ELF LOAD 对齐 >=16KiB，实际静态输入和最终库哈希记录在 `native-build.json`。
 
