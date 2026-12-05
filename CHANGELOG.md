@@ -4,6 +4,17 @@
 
 首版内容涵盖从[初始源码](https://github.com/li88iioo/Pathfin/commit/ed01b3e91565d31fcf736ed4d010eda69132050d)到 `v0.1.0` 标签的全部提交。本地测试 build 不单独列为正式版本。
 
+## [0.1.11] - 2026-12-05
+
+### 修复
+
+- 修复部分影片和剧集点击播放时闪退的问题。遇到异常的音轨尾部裁剪信息时，播放器会限制缓冲区大小，避免起播时耗尽内存。[音轨起播修复](https://github.com/li88iioo/Pathfin/commit/6658c84512f7d218cd25efc948d00f06084ff4de)
+- 修复部分封面长期显示为灰色占位的问题。重新加载时，应用会自动重取损坏的缩略图，其他已缓存的封面仍可离线显示。[封面缓存修复](https://github.com/li88iioo/Pathfin/commit/566049ef462c0230dc0060c76e846b6b217ac3e5)
+
+### 组件更新
+
+- 更新 Compose 和 Haze 界面组件，并同步开源许可。修正内置 FFmpeg 和 libplacebo 的版本标识。[界面组件更新](https://github.com/li88iioo/Pathfin/commit/7a916ad6c716f782eeb3032ef5958370ab1bd304) · [原生组件构建](https://github.com/li88iioo/Pathfin/commit/939244887de21a8030dbaf307e3a64d24a030b6e)
+
 ## [0.1.10] - 2026-11-28
 
 ### 新增
@@ -202,6 +213,7 @@
 - 在线字幕需要服务器配置提供商并授予相应权限；实际解码性能取决于设备和媒体，不能保证所有设备都能流畅软解 4K。
 - 正式版与开发版使用独立包名，账号和设置不互通；覆盖升级需保持相同包名和签名。
 
+[0.1.11]: https://github.com/li88iioo/Pathfin/compare/v0.1.10...v0.1.11
 [0.1.10]: https://github.com/li88iioo/Pathfin/compare/v0.1.9...v0.1.10
 [0.1.9]: https://github.com/li88iioo/Pathfin/compare/v0.1.8...v0.1.9
 [0.1.8]: https://github.com/li88iioo/Pathfin/compare/v0.1.7...v0.1.8
