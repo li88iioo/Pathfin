@@ -43,6 +43,7 @@ import java.nio.ByteOrder
 import java.security.MessageDigest
 import java.util.concurrent.CopyOnWriteArrayList
 import java.util.concurrent.CountDownLatch
+import java.util.concurrent.FutureTask
 import java.util.concurrent.TimeUnit
 import java.util.concurrent.atomic.AtomicBoolean
 import java.util.concurrent.atomic.AtomicReference
@@ -246,6 +247,63 @@ class ExoFfmpegAudioTest {
         assertTrue("近满幅波峰应受限，但 200% 仍应比 150% 响", maximum > middle * 1.1 && maximum < baseline * 7.94)
         assertEquals("播放中恢复 100% 应回到原幅度", 1.0, restored / baseline, .05)
         Log.i("PathfinAudioVerification", "7.1 → stereo, one AudioTrack, RMS 100/110/150/200/100: $baseline $first $middle $maximum $restored")
+    }
+
+    @Test fun pathfinPcmSinkKeepsNormalPaddingAndPlaysWhenPaddingExceedsBudget() {
+        val context = instrumentation.targetContext
+        val stereoFrameBytes = 4
+        val sampleRate = 48_000
+        val inputFrames = 2_400
+        val normalPadding = 16
+        val overBudgetPadding = 4 * 1024 * 1024 / stereoFrameBytes + 1
+        fun capturePcm(padding: Int): ByteArray {
+            val capture = FutureTask {
+                val written = ByteArrayOutputStream()
+                val provider = object : ForwardingAudioOutputProvider(AudioTrackAudioOutputProvider.Builder(context).build()) {
+                    override fun getAudioOutput(config: AudioOutputProvider.OutputConfig): AudioOutput =
+                        object : ForwardingAudioOutput(super.getAudioOutput(config)) {
+                            override fun write(buffer: ByteBuffer, encodedAccessUnitCount: Int, presentationTimeUs: Long): Boolean {
+                                val submitted = buffer.duplicate()
+                                val consumed = super.write(buffer, encodedAccessUnitCount, presentationTimeUs)
+                                val bytes = ByteArray(buffer.position() - submitted.position())
+                                submitted.get(bytes)
+                                written.write(bytes)
+                                return consumed
+                            }
+                        }
+                }
+                val sink = playbackAudioSink(context, PlaybackPcmProcessor(speakerOutput = false), false, provider)
+                val pcm = ByteBuffer.allocateDirect(inputFrames * stereoFrameBytes).order(ByteOrder.LITTLE_ENDIAN)
+                repeat(inputFrames) {
+                    val sample = (1_400 * sin(2 * PI * 440 * it / sampleRate)).toInt()
+                    pcm.putShort(sample.toShort())
+                    pcm.putShort((-sample).toShort())
+                }
+                pcm.flip()
+                try {
+                    val format = Format.Builder().setSampleMimeType(MimeTypes.AUDIO_RAW).setSampleRate(sampleRate)
+                        .setChannelCount(2).setPcmEncoding(C.ENCODING_PCM_16BIT).setEncoderPadding(padding).build()
+                    sink.configure(AudioSink.AudioSinkConfig.Builder(format).build())
+                    sink.setVolume(0f)
+                    sink.play()
+                    assertTrue("首个 PCM 缓冲应完整消耗", sink.handleBuffer(pcm, 0, 1))
+                    written.toByteArray()
+                } finally {
+                    sink.release()
+                }
+            }
+            instrumentation.runOnMainSync(capture)
+            return capture.get()
+        }
+
+        // Media3 会在起播时淡入 20 ms，用同一输出链路的无裁剪结果作为参照。
+        val reference = capturePcm(0)
+        assertEquals(inputFrames * stereoFrameBytes, reference.size)
+        val samples = ByteBuffer.wrap(reference).order(ByteOrder.LITTLE_ENDIAN).asShortBuffer()
+        assertTrue("淡入后应写入有效音频", (inputFrames until samples.limit()).any { abs(samples.get(it).toInt()) > 1_000 })
+        assertArrayEquals("正常裁剪应仅减少尾部样本", reference.copyOf((inputFrames - normalPadding) * stereoFrameBytes),
+            capturePcm(normalPadding))
+        assertArrayEquals("越界尾裁值应保持完整 PCM 输出", reference, capturePcm(overBudgetPadding))
     }
 
     @Test fun boostedExternalReceiverKeepsItsEncodedTracksWhileSpeakersDecodeTrueHd() {

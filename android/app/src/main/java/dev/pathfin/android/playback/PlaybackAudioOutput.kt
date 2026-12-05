@@ -12,6 +12,7 @@ import androidx.media3.common.Format
 import androidx.media3.common.MimeTypes
 import androidx.media3.decoder.ffmpeg.FfmpegLibrary
 import androidx.media3.exoplayer.mediacodec.MediaCodecUtil
+import androidx.media3.common.util.Util
 import androidx.media3.common.util.UnstableApi
 import androidx.media3.exoplayer.audio.AudioOutput
 import androidx.media3.exoplayer.audio.AudioOutputProvider
@@ -47,6 +48,26 @@ private fun hasPcmDecoder(context: Context, format: Format): Boolean {
     return try {
         MediaCodecUtil.getDecoderInfos(mime, false, false).any { it.isFormatSupported(context, format) }
     } catch (_: MediaCodecUtil.DecoderQueryException) { false }
+}
+
+// Media3 会按尾部采样数一次性分配 PCM 缓冲；超出预算时保留原声直到片尾。
+private const val MAX_AUDIO_TAIL_BYTES = 4 * 1024 * 1024
+
+@androidx.annotation.OptIn(UnstableApi::class)
+@Suppress("DEPRECATION") // Media3 的配置复制器不能替换 format，重建时需保留旧接口上的缓冲配置。
+internal fun AudioSink.AudioSinkConfig.withBoundedPcmPadding(): AudioSink.AudioSinkConfig {
+    val padding = format.encoderPadding
+    if (padding == 0 || format.sampleMimeType != MimeTypes.AUDIO_RAW || !Util.isEncodingLinearPcm(format.pcmEncoding)) return this
+    val channels = format.channelCount.coerceAtLeast(1)
+    val bytesPerSample = Util.getPcmFrameSize(format.pcmEncoding, 1)
+    if (padding in 0..MAX_AUDIO_TAIL_BYTES / bytesPerSample / channels) return this
+
+    return AudioSink.AudioSinkConfig.Builder(format.buildUpon().setEncoderPadding(0).build())
+        .setPreferredBufferSizeOverride(preferredBufferSizeOverride)
+        .setOutputChannelMapping(outputChannelMapping)
+        .setTimeline(timeline)
+        .setMediaPeriodId(mediaPeriodId)
+        .build()
 }
 
 @androidx.annotation.OptIn(UnstableApi::class)
@@ -98,7 +119,7 @@ internal fun playbackAudioSink(context: Context, processor: PlaybackPcmProcessor
                 onPassthroughChanged?.invoke(encoded)
             }
             processor.channelMask = if (audioSinkConfig.outputChannelMapping == null) audioSinkConfig.format.channelMask else 0
-            super.configure(audioSinkConfig)
+            super.configure(audioSinkConfig.withBoundedPcmPadding())
         }
         override fun getAudioCapabilities() = (outputProvider as? AudioTrackAudioOutputProvider)?.audioCapabilities ?: super.getAudioCapabilities()
     }
